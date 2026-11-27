@@ -1,0 +1,12 @@
+field,type,definition,location
+record_id,string,Unique extracted source row,data/public/mahindra_uv_sales_oct_2025_2026.csv
+model_reported,string,Exact manufacturer model grouping,data/public/mahindra_uv_sales_oct_2025_2026.csv
+fuel_group_reported,string,Exact manufacturer fuel grouping,data/public/mahindra_uv_sales_oct_2025_2026.csv
+sales_oct_2025,integer,October 2025 national domestic manufacturer reported sales in vehicles,public and derived sales files
+sales_oct_2026,integer,October 2026 national domestic manufacturer reported sales in vehicles,public and derived sales files
+change_units,integer,2026 sales minus 2025 sales,data/derived/mahindra_uv_family_comparison.csv
+yoy_pct,decimal or blank,100 times current divided by prior minus 100; blank when prior is zero,data/derived/mahindra_uv_family_comparison.csv
+share_oct_2026_pct,decimal,Family share of the 73338 reported national domestic UV units; not local market share,data/derived/mahindra_uv_family_comparison.csv
+data_class,enum,PUBLIC_REPORTED or ANALYST_DERIVED_FROM_PUBLIC or SUPPLIED_UNVERIFIED_REFERENCE or SYNTHETIC_PLANNED,All datasets and registers
+source_record_ids,string,Semicolon separated IDs giving exact aggregation membership,data/derived/mahindra_uv_family_comparison.csv
+prior_value and current_value,decimal,Values with explicit period scope and unit; margin is a percentage,data/public/mahindra_automotive_financials_h1.csv

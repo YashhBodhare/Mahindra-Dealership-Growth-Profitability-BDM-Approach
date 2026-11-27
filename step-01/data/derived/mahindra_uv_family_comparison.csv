@@ -1,0 +1,10 @@
+family,sales_oct_2025,sales_oct_2026,change_units,yoy_pct,share_oct_2026_pct,reporting_note,source_ids,source_record_ids,data_class,geography
+Thar and Thar Roxx,12029,11956,-73,-0.61,16.3,Reported combined family; no model split,S01,S01-01;S01-02,ANALYST_DERIVED_FROM_PUBLIC,India domestic
+XUV3XO and XUV400,12389,10904,-1485,-11.99,14.87,Analyst aggregate of two source rows; no standalone XUV3XO split,S01,S01-05;S01-06,ANALYST_DERIVED_FROM_PUBLIC,India domestic
+Bolero,14343,12348,-1995,-13.91,16.84,Reported name; submodels not allocated,S01,S01-08,ANALYST_DERIVED_FROM_PUBLIC,India domestic
+Scorpio,17880,19353,1473,8.24,26.39,Reported name; submodels not allocated,S01,S01-10;S01-11,ANALYST_DERIVED_FROM_PUBLIC,India domestic
+XUV700 and XUV7XO,10139,10254,115,1.13,13.98,Analyst transition family; product mix changed,S01;S04,S01-12;S01-13;S01-14;S01-15,ANALYST_DERIVED_FROM_PUBLIC,India domestic
+Electric Origin SUV,4842,8523,3681,76.02,11.62,Reported aggregate; no individual EV split,S01,S01-16,ANALYST_DERIVED_FROM_PUBLIC,India domestic
+Marazzo,2,0,-2,-100.0,0.0,Reported name,S01,S01-09,ANALYST_DERIVED_FROM_PUBLIC,India domestic
+KUV100,0,0,0,,0.0,Both periods zero; percentage change undefined,S01,S01-03;S01-04,ANALYST_DERIVED_FROM_PUBLIC,India domestic
+XUV300,0,0,0,,0.0,Both periods zero; percentage change undefined,S01,S01-07,ANALYST_DERIVED_FROM_PUBLIC,India domestic

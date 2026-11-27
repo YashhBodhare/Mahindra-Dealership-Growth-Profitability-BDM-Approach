@@ -1,0 +1,5 @@
+source_id,source_name,campaign_id,attribution
+SRC01,Search enquiry,DEMO_SEARCH,First recorded enquiry source
+SRC02,Showroom walk-in,DEMO_WALKIN,First recorded enquiry source
+SRC03,Customer referral,DEMO_REFERRAL,First recorded enquiry source
+SRC04,Community event,DEMO_EVENT,First recorded enquiry source

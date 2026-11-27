@@ -1,0 +1,414 @@
+activity_id,opportunity_id,type,event_at_ist,scheduled_at_ist,completed_at_ist,outcome,status,owner_id,action,data_class
+ACT0001,OPP001,First attempt,2026-10-01T10:15:00,,2026-10-01T10:15:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0002,OPP001,Contacted,2026-10-01T10:35:00,,2026-10-01T10:35:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0003,OPP001,Qualified,2026-10-03T10:00:00,,2026-10-03T10:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0004,OPP001,Test drive,2026-10-05T10:00:00,2026-10-05T10:00:00,2026-10-05T10:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0005,OPP001,Quote sent,2026-10-06T10:00:00,,2026-10-06T10:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0006,OPP001,Booked,2026-10-10T10:00:00,,2026-10-10T10:00:00,Completed,Completed,SO1,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0007,OPP001,Delivered,2026-10-19T10:00:00,,2026-10-19T10:00:00,Completed,Completed,SO1,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0008,OPP002,First attempt,2026-10-02T10:30:00,,2026-10-02T10:30:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0009,OPP002,Contacted,2026-10-02T10:50:00,,2026-10-02T10:50:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0010,OPP002,Qualified,2026-10-05T10:00:00,,2026-10-05T10:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0011,OPP002,Test drive,2026-10-05T10:00:00,2026-10-06T10:00:00,2026-10-06T10:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0012,OPP002,Quote sent,2026-10-07T10:00:00,,2026-10-07T10:00:00,Completed,Completed,SO2,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0013,OPP002,Booked,2026-10-12T10:00:00,,2026-10-12T10:00:00,Completed,Completed,SO2,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0014,OPP002,Delivered,2026-10-20T10:00:00,,2026-10-20T10:00:00,Completed,Completed,SO2,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0015,OPP003,First attempt,2026-10-03T10:45:00,,2026-10-03T10:45:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0016,OPP003,Contacted,2026-10-03T11:05:00,,2026-10-03T11:05:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0017,OPP003,Qualified,2026-10-05T10:00:00,,2026-10-05T10:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0018,OPP003,Test drive,2026-10-06T10:00:00,2026-10-07T10:00:00,2026-10-07T10:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0019,OPP003,Quote sent,2026-10-08T10:00:00,,2026-10-08T10:00:00,Completed,Completed,SO3,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0020,OPP003,Booked,2026-10-12T10:00:00,,2026-10-12T10:00:00,Completed,Completed,SO3,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0021,OPP003,Delivered,2026-10-21T10:00:00,,2026-10-21T10:00:00,Completed,Completed,SO3,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0022,OPP004,First attempt,2026-10-05T10:15:00,,2026-10-05T10:15:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0023,OPP004,Contacted,2026-10-05T10:35:00,,2026-10-05T10:35:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0024,OPP004,Qualified,2026-10-06T10:00:00,,2026-10-06T10:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0025,OPP004,Test drive,2026-10-07T10:00:00,2026-10-08T10:00:00,2026-10-08T10:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0026,OPP004,Quote sent,2026-10-09T10:00:00,,2026-10-09T10:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0027,OPP004,Booked,2026-10-13T10:00:00,,2026-10-13T10:00:00,Completed,Completed,SO1,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0028,OPP004,Follow-up,2026-10-04T10:00:00,2026-11-28T11:00:00,,Pending,Open,SO1,"Confirm finance documents, allocation and delivery date",SYNTHETIC_OPERATIONS
+ACT0029,OPP005,First attempt,2026-10-05T10:30:00,,2026-10-05T10:30:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0030,OPP005,Contacted,2026-10-05T10:50:00,,2026-10-05T10:50:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0031,OPP005,Qualified,2026-10-07T10:00:00,,2026-10-07T10:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0032,OPP005,Test drive,2026-10-08T10:00:00,2026-10-09T10:00:00,2026-10-09T10:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0033,OPP005,Quote sent,2026-10-10T10:00:00,,2026-10-10T10:00:00,Completed,Completed,SO2,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0034,OPP005,Booked,2026-10-14T10:00:00,,2026-10-14T10:00:00,Completed,Completed,SO2,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0035,OPP005,Follow-up,2026-10-05T10:00:00,2026-11-30T10:00:00,,Pending,Open,SO2,"Confirm finance documents, allocation and delivery date",SYNTHETIC_OPERATIONS
+ACT0036,OPP006,First attempt,2026-10-06T10:45:00,,2026-10-06T10:45:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0037,OPP006,Contacted,2026-10-06T11:05:00,,2026-10-06T11:05:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0038,OPP006,Qualified,2026-10-08T10:00:00,,2026-10-08T10:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0039,OPP006,Test drive,2026-10-09T10:00:00,2026-10-10T10:00:00,2026-10-10T10:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0040,OPP006,Quote sent,2026-10-12T10:00:00,,2026-10-12T10:00:00,Completed,Completed,SO3,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0041,OPP006,Follow-up,2026-10-06T10:00:00,2026-11-26T11:00:00,,Pending,Open,SO3,Obtain a matched competitor quote and review current terms,SYNTHETIC_OPERATIONS
+ACT0042,OPP007,First attempt,2026-10-07T10:15:00,,2026-10-07T10:15:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0043,OPP007,Contacted,2026-10-07T10:35:00,,2026-10-07T10:35:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0044,OPP007,Qualified,2026-10-09T10:00:00,,2026-10-09T10:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0045,OPP007,Test drive,2026-10-10T10:00:00,2026-10-12T10:00:00,2026-10-12T10:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0046,OPP007,Quote sent,2026-10-12T10:00:00,,2026-10-12T10:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0047,OPP008,First attempt,2026-10-08T10:30:00,,2026-10-08T10:30:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0048,OPP008,Contacted,2026-10-08T10:50:00,,2026-10-08T10:50:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0049,OPP008,Qualified,2026-10-10T10:00:00,,2026-10-10T10:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0050,OPP008,Test drive,2026-10-12T10:00:00,2026-10-12T10:00:00,2026-10-12T10:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0051,OPP008,Follow-up,2026-10-08T10:00:00,2026-11-30T10:00:00,,Pending,Open,SO2,Agree the next test drive or purchase discussion,SYNTHETIC_OPERATIONS
+ACT0052,OPP009,First attempt,2026-10-09T10:45:00,,2026-10-09T10:45:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0053,OPP009,Contacted,2026-10-09T11:05:00,,2026-10-09T11:05:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0054,OPP009,Qualified,2026-10-12T10:00:00,,2026-10-12T10:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0055,OPP009,Follow-up,2026-10-09T10:00:00,2026-11-26T11:00:00,,Pending,Open,SO3,"Review refuelling access, luggage and expected usage",SYNTHETIC_OPERATIONS
+ACT0056,OPP010,First attempt,2026-10-10T10:15:00,,2026-10-10T10:15:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0057,OPP010,Contacted,2026-10-10T10:35:00,,2026-10-10T10:35:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0058,OPP010,Qualified,2026-10-12T10:00:00,,2026-10-12T10:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0059,OPP010,Follow-up,2026-10-10T10:00:00,2026-11-28T11:00:00,,Pending,Open,SO1,Agree the next test drive or purchase discussion,SYNTHETIC_OPERATIONS
+ACT0060,OPP011,First attempt,2026-10-12T10:30:00,,2026-10-12T10:30:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0061,OPP011,Contacted,2026-10-12T10:50:00,,2026-10-12T10:50:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0062,OPP011,Follow-up,2026-10-11T10:00:00,2026-11-30T10:00:00,,Pending,Open,SO2,Agree the next test drive or purchase discussion,SYNTHETIC_OPERATIONS
+ACT0063,OPP012,First attempt,2026-10-12T10:45:00,,2026-10-12T10:45:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0064,OPP012,Contacted,2026-10-12T11:05:00,,2026-10-12T11:05:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0065,OPP012,Qualified,2026-10-14T10:00:00,,2026-10-14T10:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0066,OPP012,Test drive,2026-10-15T10:00:00,2026-10-16T10:00:00,2026-10-16T10:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0067,OPP012,Quote sent,2026-10-17T10:00:00,,2026-10-17T10:00:00,Completed,Completed,SO3,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0068,OPP012,Booked,2026-10-21T10:00:00,,2026-10-21T10:00:00,Completed,Completed,SO3,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0069,OPP012,Lost,2026-10-26T10:00:00,,2026-10-26T10:00:00,Booking cancelled,Completed,SO3,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0070,OPP013,First attempt,2026-10-13T10:15:00,,2026-10-13T10:15:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0071,OPP013,Contacted,2026-10-13T10:35:00,,2026-10-13T10:35:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0072,OPP013,Qualified,2026-10-15T10:00:00,,2026-10-15T10:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0073,OPP013,Test drive,2026-10-16T10:00:00,2026-10-17T10:00:00,2026-10-17T10:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0074,OPP013,Quote sent,2026-10-19T10:00:00,,2026-10-19T10:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0075,OPP013,Lost,2026-10-26T10:00:00,,2026-10-26T10:00:00,Competitor offer,Completed,SO1,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0076,OPP014,First attempt,2026-10-14T10:30:00,,2026-10-14T10:30:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0077,OPP014,Contacted,2026-10-14T10:50:00,,2026-10-14T10:50:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0078,OPP014,Qualified,2026-10-16T10:00:00,,2026-10-16T10:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0079,OPP014,Test drive,2026-10-17T10:00:00,2026-10-19T10:00:00,2026-10-19T10:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0080,OPP014,Quote sent,2026-10-19T10:00:00,,2026-10-19T10:00:00,Completed,Completed,SO2,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0081,OPP014,Lost,2026-10-26T10:00:00,,2026-10-26T10:00:00,Delivery timing,Completed,SO2,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0082,OPP015,First attempt,2026-10-15T10:45:00,,2026-10-15T10:45:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0083,OPP015,Contacted,2026-10-15T11:05:00,,2026-10-15T11:05:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0084,OPP015,Qualified,2026-10-17T10:00:00,,2026-10-17T10:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0085,OPP015,Nurture,2026-10-19T10:00:00,,2026-10-19T10:00:00,Completed,Completed,SO3,Agree timing for later purchase,SYNTHETIC_OPERATIONS
+ACT0086,OPP015,Follow-up,2026-10-15T10:00:00,2026-12-15T11:00:00,,Pending,Open,SO3,Reconfirm the agreed purchase timing,SYNTHETIC_OPERATIONS
+ACT0087,OPP016,Follow-up,2026-11-27T10:00:00,2026-11-28T11:00:00,,Pending,Open,SO1,Make the first enquiry response,SYNTHETIC_OPERATIONS
+ACT0088,OPP017,First attempt,2026-11-26T10:30:00,,2026-11-26T10:30:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0089,OPP017,Contacted,2026-11-26T10:50:00,,2026-11-26T10:50:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0090,OPP017,Follow-up,2026-11-26T10:00:00,2026-11-30T10:00:00,,Pending,Open,SO2,Agree the next test drive or purchase discussion,SYNTHETIC_OPERATIONS
+ACT0091,OPP018,First attempt,2026-11-24T10:45:00,,2026-11-24T10:45:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0092,OPP018,Contacted,2026-11-24T11:05:00,,2026-11-24T11:05:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0093,OPP018,Qualified,2026-11-26T10:00:00,,2026-11-26T10:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0094,OPP018,Follow-up,2026-11-24T10:00:00,2026-11-26T11:00:00,,Pending,Open,SO3,"Review refuelling access, luggage and expected usage",SYNTHETIC_OPERATIONS
+ACT0095,OPP019,First attempt,2026-11-23T10:15:00,,2026-11-23T10:15:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0096,OPP019,Contacted,2026-11-23T10:35:00,,2026-11-23T10:35:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0097,OPP019,Qualified,2026-11-24T10:00:00,,2026-11-24T10:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0098,OPP019,Test drive,2026-11-25T10:00:00,2026-11-26T10:00:00,,No show,No show,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0099,OPP019,Follow-up,2026-11-22T10:00:00,2026-11-28T11:00:00,,Pending,Open,SO1,Agree the next test drive or purchase discussion,SYNTHETIC_OPERATIONS
+ACT0100,OPP020,First attempt,2026-11-18T10:30:00,,2026-11-18T10:30:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0101,OPP020,Contacted,2026-11-18T10:50:00,,2026-11-18T10:50:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0102,OPP020,Qualified,2026-11-20T10:00:00,,2026-11-20T10:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0103,OPP020,Test drive,2026-11-21T10:00:00,2026-11-23T10:00:00,2026-11-23T10:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0104,OPP020,Quote sent,2026-11-23T10:00:00,,2026-11-23T10:00:00,Completed,Completed,SO2,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0105,OPP020,Follow-up,2026-11-18T10:00:00,2026-11-30T10:00:00,,Pending,Open,SO2,Obtain a matched competitor quote and review current terms,SYNTHETIC_OPERATIONS
+ACT0106,OPP021,First attempt,2026-10-01T11:10:00,,2026-10-01T11:10:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0107,OPP021,Contacted,2026-10-01T11:30:00,,2026-10-01T11:30:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0108,OPP021,Qualified,2026-10-03T11:00:00,,2026-10-03T11:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0109,OPP021,Test drive,2026-10-05T10:00:00,2026-10-05T11:00:00,2026-10-05T11:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0110,OPP021,Quote sent,2026-10-06T11:00:00,,2026-10-06T11:00:00,Completed,Completed,SO2,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0111,OPP021,Booked,2026-10-10T11:00:00,,2026-10-10T11:00:00,Completed,Completed,SO2,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0112,OPP021,Delivered,2026-10-19T11:00:00,,2026-10-19T11:00:00,Completed,Completed,SO2,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0113,OPP022,First attempt,2026-10-02T11:25:00,,2026-10-02T11:25:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0114,OPP022,Contacted,2026-10-02T11:45:00,,2026-10-02T11:45:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0115,OPP022,Qualified,2026-10-05T10:00:00,,2026-10-05T10:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0116,OPP022,Test drive,2026-10-05T11:00:00,2026-10-06T11:00:00,2026-10-06T11:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0117,OPP022,Quote sent,2026-10-07T11:00:00,,2026-10-07T11:00:00,Completed,Completed,SO3,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0118,OPP022,Booked,2026-10-12T10:00:00,,2026-10-12T10:00:00,Completed,Completed,SO3,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0119,OPP022,Delivered,2026-10-20T11:00:00,,2026-10-20T11:00:00,Completed,Completed,SO3,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0120,OPP023,First attempt,2026-10-03T11:40:00,,2026-10-03T11:40:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0121,OPP023,Contacted,2026-10-03T12:00:00,,2026-10-03T12:00:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0122,OPP023,Qualified,2026-10-05T11:00:00,,2026-10-05T11:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0123,OPP023,Test drive,2026-10-06T11:00:00,2026-10-07T11:00:00,2026-10-07T11:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0124,OPP023,Quote sent,2026-10-08T11:00:00,,2026-10-08T11:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0125,OPP023,Booked,2026-10-12T11:00:00,,2026-10-12T11:00:00,Completed,Completed,SO1,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0126,OPP023,Delivered,2026-10-21T11:00:00,,2026-10-21T11:00:00,Completed,Completed,SO1,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0127,OPP024,First attempt,2026-10-05T10:10:00,,2026-10-05T10:10:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0128,OPP024,Contacted,2026-10-05T10:30:00,,2026-10-05T10:30:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0129,OPP024,Qualified,2026-10-06T11:00:00,,2026-10-06T11:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0130,OPP024,Test drive,2026-10-07T11:00:00,2026-10-08T11:00:00,2026-10-08T11:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0131,OPP024,Quote sent,2026-10-09T11:00:00,,2026-10-09T11:00:00,Completed,Completed,SO2,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0132,OPP024,Booked,2026-10-13T11:00:00,,2026-10-13T11:00:00,Completed,Completed,SO2,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0133,OPP024,Delivered,2026-10-22T11:00:00,,2026-10-22T11:00:00,Completed,Completed,SO2,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0134,OPP025,First attempt,2026-10-05T11:25:00,,2026-10-05T11:25:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0135,OPP025,Contacted,2026-10-05T11:45:00,,2026-10-05T11:45:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0136,OPP025,Qualified,2026-10-07T11:00:00,,2026-10-07T11:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0137,OPP025,Test drive,2026-10-08T11:00:00,2026-10-09T11:00:00,2026-10-09T11:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0138,OPP025,Quote sent,2026-10-10T11:00:00,,2026-10-10T11:00:00,Completed,Completed,SO3,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0139,OPP025,Booked,2026-10-14T11:00:00,,2026-10-14T11:00:00,Completed,Completed,SO3,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0140,OPP025,Delivered,2026-10-23T11:00:00,,2026-10-23T11:00:00,Completed,Completed,SO3,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0141,OPP026,First attempt,2026-10-06T11:40:00,,2026-10-06T11:40:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0142,OPP026,Contacted,2026-10-06T12:00:00,,2026-10-06T12:00:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0143,OPP026,Qualified,2026-10-08T11:00:00,,2026-10-08T11:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0144,OPP026,Test drive,2026-10-09T11:00:00,2026-10-10T11:00:00,2026-10-10T11:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0145,OPP026,Quote sent,2026-10-12T10:00:00,,2026-10-12T10:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0146,OPP026,Booked,2026-10-15T11:00:00,,2026-10-15T11:00:00,Completed,Completed,SO1,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0147,OPP026,Follow-up,2026-10-06T11:00:00,2026-11-30T10:00:00,,Pending,Open,SO1,"Confirm finance documents, allocation and delivery date",SYNTHETIC_OPERATIONS
+ACT0148,OPP027,First attempt,2026-10-07T11:10:00,,2026-10-07T11:10:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0149,OPP027,Contacted,2026-10-07T11:30:00,,2026-10-07T11:30:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0150,OPP027,Qualified,2026-10-09T11:00:00,,2026-10-09T11:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0151,OPP027,Test drive,2026-10-10T11:00:00,2026-10-12T10:00:00,2026-10-12T10:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0152,OPP027,Quote sent,2026-10-12T11:00:00,,2026-10-12T11:00:00,Completed,Completed,SO2,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0153,OPP027,Follow-up,2026-10-07T11:00:00,2026-11-26T11:00:00,,Pending,Open,SO2,Obtain a matched competitor quote and review current terms,SYNTHETIC_OPERATIONS
+ACT0154,OPP028,First attempt,2026-10-08T11:25:00,,2026-10-08T11:25:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0155,OPP028,Contacted,2026-10-08T11:45:00,,2026-10-08T11:45:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0156,OPP028,Qualified,2026-10-10T11:00:00,,2026-10-10T11:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0157,OPP028,Test drive,2026-10-12T10:00:00,2026-10-12T11:00:00,2026-10-12T11:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0158,OPP029,First attempt,2026-10-09T11:40:00,,2026-10-09T11:40:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0159,OPP029,Contacted,2026-10-09T12:00:00,,2026-10-09T12:00:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0160,OPP029,Qualified,2026-10-12T10:00:00,,2026-10-12T10:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0161,OPP029,Follow-up,2026-10-09T11:00:00,2026-11-30T10:00:00,,Pending,Open,SO1,Agree the next test drive or purchase discussion,SYNTHETIC_OPERATIONS
+ACT0162,OPP030,First attempt,2026-10-10T11:10:00,,2026-10-10T11:10:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0163,OPP030,Contacted,2026-10-10T11:30:00,,2026-10-10T11:30:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0164,OPP030,Lost,2026-10-17T11:00:00,,2026-10-17T11:00:00,Budget mismatch,Completed,SO2,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0165,OPP031,First attempt,2026-10-12T10:25:00,,2026-10-12T10:25:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0166,OPP031,Contacted,2026-10-12T10:45:00,,2026-10-12T10:45:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0167,OPP031,Qualified,2026-10-13T11:00:00,,2026-10-13T11:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0168,OPP031,Test drive,2026-10-14T11:00:00,2026-10-15T11:00:00,2026-10-15T11:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0169,OPP031,Quote sent,2026-10-16T11:00:00,,2026-10-16T11:00:00,Completed,Completed,SO3,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0170,OPP031,Booked,2026-10-20T11:00:00,,2026-10-20T11:00:00,Completed,Completed,SO3,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0171,OPP031,Lost,2026-10-26T10:00:00,,2026-10-26T10:00:00,Booking cancelled,Completed,SO3,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0172,OPP032,First attempt,2026-10-12T11:40:00,,2026-10-12T11:40:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0173,OPP032,Contacted,2026-10-12T12:00:00,,2026-10-12T12:00:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0174,OPP032,Qualified,2026-10-14T11:00:00,,2026-10-14T11:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0175,OPP032,Test drive,2026-10-15T11:00:00,2026-10-16T11:00:00,2026-10-16T11:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0176,OPP032,Quote sent,2026-10-17T11:00:00,,2026-10-17T11:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0177,OPP032,Lost,2026-10-24T11:00:00,,2026-10-24T11:00:00,Competitor offer,Completed,SO1,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0178,OPP033,First attempt,2026-10-13T11:10:00,,2026-10-13T11:10:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0179,OPP033,Contacted,2026-10-13T11:30:00,,2026-10-13T11:30:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0180,OPP033,Qualified,2026-10-15T11:00:00,,2026-10-15T11:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0181,OPP033,Test drive,2026-10-16T11:00:00,2026-10-17T11:00:00,2026-10-17T11:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0182,OPP033,Quote sent,2026-10-19T10:00:00,,2026-10-19T10:00:00,Completed,Completed,SO2,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0183,OPP033,Lost,2026-10-26T10:00:00,,2026-10-26T10:00:00,Delivery timing,Completed,SO2,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0184,OPP034,First attempt,2026-10-14T11:25:00,,2026-10-14T11:25:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0185,OPP034,Contacted,2026-10-14T11:45:00,,2026-10-14T11:45:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0186,OPP034,Qualified,2026-10-16T11:00:00,,2026-10-16T11:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0187,OPP034,Test drive,2026-10-17T11:00:00,2026-10-19T10:00:00,2026-10-19T10:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0188,OPP034,Quote sent,2026-10-19T11:00:00,,2026-10-19T11:00:00,Completed,Completed,SO3,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0189,OPP034,Lost,2026-10-26T11:00:00,,2026-10-26T11:00:00,Finance declined,Completed,SO3,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0190,OPP035,First attempt,2026-10-15T11:40:00,,2026-10-15T11:40:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0191,OPP035,Contacted,2026-10-15T12:00:00,,2026-10-15T12:00:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0192,OPP035,Qualified,2026-10-17T11:00:00,,2026-10-17T11:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0193,OPP035,Nurture,2026-10-19T10:00:00,,2026-10-19T10:00:00,Completed,Completed,SO1,Agree timing for later purchase,SYNTHETIC_OPERATIONS
+ACT0194,OPP036,Follow-up,2026-11-27T11:00:00,2026-11-26T11:00:00,,Pending,Open,SO2,Make the first enquiry response,SYNTHETIC_OPERATIONS
+ACT0195,OPP037,First attempt,2026-11-26T11:25:00,,2026-11-26T11:25:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0196,OPP037,Contacted,2026-11-26T11:45:00,,2026-11-26T11:45:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0197,OPP037,Follow-up,2026-11-26T11:00:00,2026-11-28T11:00:00,,Pending,Open,SO3,"Review refuelling access, luggage and expected usage",SYNTHETIC_OPERATIONS
+ACT0198,OPP038,First attempt,2026-11-24T11:40:00,,2026-11-24T11:40:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0199,OPP038,Contacted,2026-11-24T12:00:00,,2026-11-24T12:00:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0200,OPP038,Qualified,2026-11-26T11:00:00,,2026-11-26T11:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0201,OPP038,Follow-up,2026-11-24T11:00:00,2026-11-30T10:00:00,,Pending,Open,SO1,Agree the next test drive or purchase discussion,SYNTHETIC_OPERATIONS
+ACT0202,OPP039,First attempt,2026-11-23T10:10:00,,2026-11-23T10:10:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0203,OPP039,Contacted,2026-11-23T10:30:00,,2026-11-23T10:30:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0204,OPP039,Qualified,2026-11-24T11:00:00,,2026-11-24T11:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0205,OPP039,Test drive,2026-11-25T11:00:00,2026-11-26T11:00:00,,No show,No show,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0206,OPP039,Follow-up,2026-11-22T11:00:00,2026-11-26T11:00:00,,Pending,Open,SO2,Agree the next test drive or purchase discussion,SYNTHETIC_OPERATIONS
+ACT0207,OPP040,First attempt,2026-11-18T11:25:00,,2026-11-18T11:25:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0208,OPP040,Contacted,2026-11-18T11:45:00,,2026-11-18T11:45:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0209,OPP040,Qualified,2026-11-20T11:00:00,,2026-11-20T11:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0210,OPP040,Test drive,2026-11-21T11:00:00,2026-11-23T10:00:00,2026-11-23T10:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0211,OPP040,Quote sent,2026-11-23T11:00:00,,2026-11-23T11:00:00,Completed,Completed,SO3,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0212,OPP040,Follow-up,2026-11-18T11:00:00,2026-11-28T11:00:00,,Pending,Open,SO3,Obtain a matched competitor quote and review current terms,SYNTHETIC_OPERATIONS
+ACT0213,OPP041,First attempt,2026-10-01T12:20:00,,2026-10-01T12:20:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0214,OPP041,Contacted,2026-10-01T12:40:00,,2026-10-01T12:40:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0215,OPP041,Qualified,2026-10-03T12:00:00,,2026-10-03T12:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0216,OPP041,Test drive,2026-10-05T10:00:00,2026-10-05T12:00:00,2026-10-05T12:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0217,OPP041,Quote sent,2026-10-06T12:00:00,,2026-10-06T12:00:00,Completed,Completed,SO3,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0218,OPP041,Booked,2026-10-10T12:00:00,,2026-10-10T12:00:00,Completed,Completed,SO3,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0219,OPP041,Delivered,2026-10-19T12:00:00,,2026-10-19T12:00:00,Completed,Completed,SO3,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0220,OPP042,First attempt,2026-10-02T12:35:00,,2026-10-02T12:35:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0221,OPP042,Contacted,2026-10-02T12:55:00,,2026-10-02T12:55:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0222,OPP042,Qualified,2026-10-05T10:00:00,,2026-10-05T10:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0223,OPP042,Test drive,2026-10-05T12:00:00,2026-10-06T12:00:00,2026-10-06T12:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0224,OPP042,Quote sent,2026-10-07T12:00:00,,2026-10-07T12:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0225,OPP042,Booked,2026-10-12T10:00:00,,2026-10-12T10:00:00,Completed,Completed,SO1,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0226,OPP042,Delivered,2026-10-20T12:00:00,,2026-10-20T12:00:00,Completed,Completed,SO1,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0227,OPP043,First attempt,2026-10-03T12:50:00,,2026-10-03T12:50:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0228,OPP043,Contacted,2026-10-03T13:10:00,,2026-10-03T13:10:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0229,OPP043,Qualified,2026-10-05T12:00:00,,2026-10-05T12:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0230,OPP043,Test drive,2026-10-06T12:00:00,2026-10-07T12:00:00,2026-10-07T12:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0231,OPP043,Quote sent,2026-10-08T12:00:00,,2026-10-08T12:00:00,Completed,Completed,SO2,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0232,OPP043,Booked,2026-10-12T12:00:00,,2026-10-12T12:00:00,Completed,Completed,SO2,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0233,OPP043,Delivered,2026-10-21T12:00:00,,2026-10-21T12:00:00,Completed,Completed,SO2,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0234,OPP044,First attempt,2026-10-05T10:20:00,,2026-10-05T10:20:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0235,OPP044,Contacted,2026-10-05T10:40:00,,2026-10-05T10:40:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0236,OPP044,Qualified,2026-10-06T12:00:00,,2026-10-06T12:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0237,OPP044,Test drive,2026-10-07T12:00:00,2026-10-08T12:00:00,2026-10-08T12:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0238,OPP044,Quote sent,2026-10-09T12:00:00,,2026-10-09T12:00:00,Completed,Completed,SO3,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0239,OPP044,Booked,2026-10-13T12:00:00,,2026-10-13T12:00:00,Completed,Completed,SO3,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0240,OPP044,Delivered,2026-10-22T12:00:00,,2026-10-22T12:00:00,Completed,Completed,SO3,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0241,OPP045,First attempt,2026-10-05T12:35:00,,2026-10-05T12:35:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0242,OPP045,Contacted,2026-10-05T12:55:00,,2026-10-05T12:55:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0243,OPP045,Qualified,2026-10-07T12:00:00,,2026-10-07T12:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0244,OPP045,Test drive,2026-10-08T12:00:00,2026-10-09T12:00:00,2026-10-09T12:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0245,OPP045,Quote sent,2026-10-10T12:00:00,,2026-10-10T12:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0246,OPP045,Booked,2026-10-14T12:00:00,,2026-10-14T12:00:00,Completed,Completed,SO1,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0247,OPP045,Delivered,2026-10-23T12:00:00,,2026-10-23T12:00:00,Completed,Completed,SO1,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0248,OPP046,First attempt,2026-10-06T12:50:00,,2026-10-06T12:50:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0249,OPP046,Contacted,2026-10-06T13:10:00,,2026-10-06T13:10:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0250,OPP046,Qualified,2026-10-08T12:00:00,,2026-10-08T12:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0251,OPP046,Test drive,2026-10-09T12:00:00,2026-10-10T12:00:00,2026-10-10T12:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0252,OPP046,Quote sent,2026-10-12T10:00:00,,2026-10-12T10:00:00,Completed,Completed,SO2,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0253,OPP046,Booked,2026-10-15T12:00:00,,2026-10-15T12:00:00,Completed,Completed,SO2,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0254,OPP046,Delivered,2026-10-24T12:00:00,,2026-10-24T12:00:00,Completed,Completed,SO2,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0255,OPP047,First attempt,2026-10-07T12:20:00,,2026-10-07T12:20:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0256,OPP047,Contacted,2026-10-07T12:40:00,,2026-10-07T12:40:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0257,OPP047,Qualified,2026-10-09T12:00:00,,2026-10-09T12:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0258,OPP047,Test drive,2026-10-10T12:00:00,2026-10-12T10:00:00,2026-10-12T10:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0259,OPP047,Quote sent,2026-10-12T12:00:00,,2026-10-12T12:00:00,Completed,Completed,SO3,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0260,OPP047,Booked,2026-10-16T12:00:00,,2026-10-16T12:00:00,Completed,Completed,SO3,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0261,OPP047,Follow-up,2026-10-07T12:00:00,2026-11-30T10:00:00,,Pending,Open,SO3,"Confirm finance documents, allocation and delivery date",SYNTHETIC_OPERATIONS
+ACT0262,OPP048,First attempt,2026-10-08T12:35:00,,2026-10-08T12:35:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0263,OPP048,Contacted,2026-10-08T12:55:00,,2026-10-08T12:55:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0264,OPP048,Qualified,2026-10-10T12:00:00,,2026-10-10T12:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0265,OPP048,Test drive,2026-10-12T10:00:00,2026-10-12T12:00:00,2026-10-12T12:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0266,OPP048,Quote sent,2026-10-13T12:00:00,,2026-10-13T12:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0267,OPP048,Follow-up,2026-10-08T12:00:00,2026-11-26T11:00:00,,Pending,Open,SO1,Obtain a matched competitor quote and review current terms,SYNTHETIC_OPERATIONS
+ACT0268,OPP049,First attempt,2026-10-09T12:50:00,,2026-10-09T12:50:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0269,OPP049,Contacted,2026-10-09T13:10:00,,2026-10-09T13:10:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0270,OPP049,Qualified,2026-10-12T10:00:00,,2026-10-12T10:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0271,OPP049,Test drive,2026-10-12T12:00:00,2026-10-13T12:00:00,2026-10-13T12:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0272,OPP050,First attempt,2026-10-10T12:20:00,,2026-10-10T12:20:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0273,OPP050,Contacted,2026-10-10T12:40:00,,2026-10-10T12:40:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0274,OPP050,Qualified,2026-10-12T12:00:00,,2026-10-12T12:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0275,OPP050,Follow-up,2026-10-10T12:00:00,2026-11-30T10:00:00,,Pending,Open,SO3,"Review refuelling access, luggage and expected usage",SYNTHETIC_OPERATIONS
+ACT0276,OPP051,First attempt,2026-10-12T10:35:00,,2026-10-12T10:35:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0277,OPP051,Contacted,2026-10-12T10:55:00,,2026-10-12T10:55:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0278,OPP051,Qualified,2026-10-13T12:00:00,,2026-10-13T12:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0279,OPP051,Test drive,2026-10-14T12:00:00,2026-10-15T12:00:00,2026-10-15T12:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0280,OPP051,Quote sent,2026-10-16T12:00:00,,2026-10-16T12:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0281,OPP051,Lost,2026-10-23T12:00:00,,2026-10-23T12:00:00,Competitor offer,Completed,SO1,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0282,OPP052,First attempt,2026-10-12T12:50:00,,2026-10-12T12:50:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0283,OPP052,Contacted,2026-10-12T13:10:00,,2026-10-12T13:10:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0284,OPP052,Qualified,2026-10-14T12:00:00,,2026-10-14T12:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0285,OPP052,Test drive,2026-10-15T12:00:00,2026-10-16T12:00:00,2026-10-16T12:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0286,OPP052,Quote sent,2026-10-17T12:00:00,,2026-10-17T12:00:00,Completed,Completed,SO2,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0287,OPP052,Lost,2026-10-24T12:00:00,,2026-10-24T12:00:00,Delivery timing,Completed,SO2,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0288,OPP053,First attempt,2026-10-13T12:20:00,,2026-10-13T12:20:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0289,OPP053,Contacted,2026-10-13T12:40:00,,2026-10-13T12:40:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0290,OPP053,Qualified,2026-10-15T12:00:00,,2026-10-15T12:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0291,OPP053,Test drive,2026-10-16T12:00:00,2026-10-17T12:00:00,2026-10-17T12:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0292,OPP053,Quote sent,2026-10-19T10:00:00,,2026-10-19T10:00:00,Completed,Completed,SO3,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0293,OPP053,Lost,2026-10-26T10:00:00,,2026-10-26T10:00:00,Finance declined,Completed,SO3,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0294,OPP054,First attempt,2026-10-14T12:35:00,,2026-10-14T12:35:00,No response,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0295,OPP054,Lost,2026-10-21T12:00:00,,2026-10-21T12:00:00,Unreachable,Completed,SO1,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0296,OPP055,First attempt,2026-10-15T12:50:00,,2026-10-15T12:50:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0297,OPP055,Contacted,2026-10-15T13:10:00,,2026-10-15T13:10:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0298,OPP055,Qualified,2026-10-17T12:00:00,,2026-10-17T12:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0299,OPP055,Nurture,2026-10-19T10:00:00,,2026-10-19T10:00:00,Completed,Completed,SO2,Agree timing for later purchase,SYNTHETIC_OPERATIONS
+ACT0300,OPP055,Follow-up,2026-10-15T12:00:00,2026-12-15T11:00:00,,Pending,Open,SO2,Reconfirm the agreed purchase timing,SYNTHETIC_OPERATIONS
+ACT0301,OPP057,First attempt,2026-11-26T12:35:00,,2026-11-26T12:35:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0302,OPP057,Contacted,2026-11-26T12:55:00,,2026-11-26T12:55:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0303,OPP057,Follow-up,2026-11-26T12:00:00,2026-11-26T11:00:00,,Pending,Open,SO1,Agree the next test drive or purchase discussion,SYNTHETIC_OPERATIONS
+ACT0304,OPP058,First attempt,2026-11-24T12:50:00,,2026-11-24T12:50:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0305,OPP058,Contacted,2026-11-24T13:10:00,,2026-11-24T13:10:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0306,OPP058,Qualified,2026-11-26T12:00:00,,2026-11-26T12:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0307,OPP058,Follow-up,2026-11-24T12:00:00,2026-11-28T11:00:00,,Pending,Open,SO2,Agree the next test drive or purchase discussion,SYNTHETIC_OPERATIONS
+ACT0308,OPP059,First attempt,2026-11-23T10:20:00,,2026-11-23T10:20:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0309,OPP059,Contacted,2026-11-23T10:40:00,,2026-11-23T10:40:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0310,OPP059,Qualified,2026-11-24T12:00:00,,2026-11-24T12:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0311,OPP059,Test drive,2026-11-25T12:00:00,2026-11-26T12:00:00,,No show,No show,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0312,OPP059,Follow-up,2026-11-22T12:00:00,2026-11-30T10:00:00,,Pending,Open,SO3,"Review refuelling access, luggage and expected usage",SYNTHETIC_OPERATIONS
+ACT0313,OPP060,First attempt,2026-11-18T12:35:00,,2026-11-18T12:35:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0314,OPP060,Contacted,2026-11-18T12:55:00,,2026-11-18T12:55:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0315,OPP060,Qualified,2026-11-20T12:00:00,,2026-11-20T12:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0316,OPP060,Test drive,2026-11-21T12:00:00,2026-11-23T10:00:00,2026-11-23T10:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0317,OPP060,Quote sent,2026-11-23T12:00:00,,2026-11-23T12:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0318,OPP060,Follow-up,2026-11-18T12:00:00,2026-11-26T11:00:00,,Pending,Open,SO1,Obtain a matched competitor quote and review current terms,SYNTHETIC_OPERATIONS
+ACT0319,OPP061,First attempt,2026-10-01T13:50:00,,2026-10-01T13:50:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0320,OPP061,Contacted,2026-10-01T14:10:00,,2026-10-01T14:10:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0321,OPP061,Qualified,2026-10-03T13:00:00,,2026-10-03T13:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0322,OPP061,Test drive,2026-10-05T10:00:00,2026-10-05T13:00:00,2026-10-05T13:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0323,OPP061,Quote sent,2026-10-06T13:00:00,,2026-10-06T13:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0324,OPP061,Booked,2026-10-10T13:00:00,,2026-10-10T13:00:00,Completed,Completed,SO1,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0325,OPP061,Delivered,2026-10-19T13:00:00,,2026-10-19T13:00:00,Completed,Completed,SO1,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0326,OPP062,First attempt,2026-10-02T14:05:00,,2026-10-02T14:05:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0327,OPP062,Contacted,2026-10-02T14:25:00,,2026-10-02T14:25:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0328,OPP062,Qualified,2026-10-05T10:00:00,,2026-10-05T10:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0329,OPP062,Test drive,2026-10-05T13:00:00,2026-10-06T13:00:00,2026-10-06T13:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0330,OPP062,Quote sent,2026-10-07T13:00:00,,2026-10-07T13:00:00,Completed,Completed,SO2,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0331,OPP062,Booked,2026-10-12T10:00:00,,2026-10-12T10:00:00,Completed,Completed,SO2,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0332,OPP062,Delivered,2026-10-20T13:00:00,,2026-10-20T13:00:00,Completed,Completed,SO2,Reconcile transaction contribution,SYNTHETIC_OPERATIONS
+ACT0333,OPP063,First attempt,2026-10-03T14:20:00,,2026-10-03T14:20:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0334,OPP063,Contacted,2026-10-03T14:40:00,,2026-10-03T14:40:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0335,OPP063,Qualified,2026-10-05T13:00:00,,2026-10-05T13:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0336,OPP063,Test drive,2026-10-06T13:00:00,2026-10-07T13:00:00,2026-10-07T13:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0337,OPP063,Quote sent,2026-10-08T13:00:00,,2026-10-08T13:00:00,Completed,Completed,SO3,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0338,OPP063,Booked,2026-10-12T13:00:00,,2026-10-12T13:00:00,Completed,Completed,SO3,Record the booking and promised delivery date,SYNTHETIC_OPERATIONS
+ACT0339,OPP064,First attempt,2026-10-05T10:50:00,,2026-10-05T10:50:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0340,OPP064,Contacted,2026-10-05T11:10:00,,2026-10-05T11:10:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0341,OPP064,Qualified,2026-10-06T13:00:00,,2026-10-06T13:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0342,OPP064,Test drive,2026-10-07T13:00:00,2026-10-08T13:00:00,2026-10-08T13:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0343,OPP064,Quote sent,2026-10-09T13:00:00,,2026-10-09T13:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0344,OPP064,Follow-up,2026-10-04T13:00:00,2026-11-28T11:00:00,,Pending,Open,SO1,Obtain a matched competitor quote and review current terms,SYNTHETIC_OPERATIONS
+ACT0345,OPP065,First attempt,2026-10-05T14:05:00,,2026-10-05T14:05:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0346,OPP065,Contacted,2026-10-05T14:25:00,,2026-10-05T14:25:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0347,OPP065,Qualified,2026-10-07T13:00:00,,2026-10-07T13:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0348,OPP065,Test drive,2026-10-08T13:00:00,2026-10-09T13:00:00,2026-10-09T13:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0349,OPP065,Follow-up,2026-10-05T13:00:00,2026-11-30T10:00:00,,Pending,Open,SO2,Agree the next test drive or purchase discussion,SYNTHETIC_OPERATIONS
+ACT0350,OPP066,First attempt,2026-10-06T14:20:00,,2026-10-06T14:20:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0351,OPP066,Contacted,2026-10-06T14:40:00,,2026-10-06T14:40:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0352,OPP066,Qualified,2026-10-08T13:00:00,,2026-10-08T13:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0353,OPP066,Test drive,2026-10-09T13:00:00,2026-10-10T13:00:00,2026-10-10T13:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0354,OPP066,Follow-up,2026-10-06T13:00:00,2026-11-26T11:00:00,,Pending,Open,SO3,"Review refuelling access, luggage and expected usage",SYNTHETIC_OPERATIONS
+ACT0355,OPP067,First attempt,2026-10-07T13:50:00,,2026-10-07T13:50:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0356,OPP067,Contacted,2026-10-07T14:10:00,,2026-10-07T14:10:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0357,OPP067,Qualified,2026-10-09T13:00:00,,2026-10-09T13:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0358,OPP067,Follow-up,2026-10-07T13:00:00,2026-11-28T11:00:00,,Pending,Open,SO1,Agree the next test drive or purchase discussion,SYNTHETIC_OPERATIONS
+ACT0359,OPP068,First attempt,2026-10-08T14:05:00,,2026-10-08T14:05:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0360,OPP068,Contacted,2026-10-08T14:25:00,,2026-10-08T14:25:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0361,OPP068,Qualified,2026-10-10T13:00:00,,2026-10-10T13:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0362,OPP068,Follow-up,2026-10-08T13:00:00,2026-11-30T10:00:00,,Pending,Open,SO2,Agree the next test drive or purchase discussion,SYNTHETIC_OPERATIONS
+ACT0363,OPP069,First attempt,2026-10-09T14:20:00,,2026-10-09T14:20:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0364,OPP069,Contacted,2026-10-09T14:40:00,,2026-10-09T14:40:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0365,OPP069,Follow-up,2026-10-09T13:00:00,2026-11-26T11:00:00,,Pending,Open,SO3,"Review refuelling access, luggage and expected usage",SYNTHETIC_OPERATIONS
+ACT0366,OPP070,First attempt,2026-10-10T13:50:00,,2026-10-10T13:50:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0367,OPP070,Contacted,2026-10-10T14:10:00,,2026-10-10T14:10:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0368,OPP070,Qualified,2026-10-12T13:00:00,,2026-10-12T13:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0369,OPP070,Test drive,2026-10-13T13:00:00,2026-10-14T13:00:00,2026-10-14T13:00:00,Attended,Completed,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0370,OPP070,Quote sent,2026-10-15T13:00:00,,2026-10-15T13:00:00,Completed,Completed,SO1,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0371,OPP070,Lost,2026-10-22T13:00:00,,2026-10-22T13:00:00,Competitor offer,Completed,SO1,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0372,OPP071,First attempt,2026-10-12T11:05:00,,2026-10-12T11:05:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0373,OPP071,Contacted,2026-10-12T11:25:00,,2026-10-12T11:25:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0374,OPP071,Qualified,2026-10-13T13:00:00,,2026-10-13T13:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0375,OPP071,Test drive,2026-10-14T13:00:00,2026-10-15T13:00:00,2026-10-15T13:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0376,OPP071,Quote sent,2026-10-16T13:00:00,,2026-10-16T13:00:00,Completed,Completed,SO2,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0377,OPP071,Lost,2026-10-23T13:00:00,,2026-10-23T13:00:00,Delivery timing,Completed,SO2,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0378,OPP072,First attempt,2026-10-12T14:20:00,,2026-10-12T14:20:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0379,OPP072,Contacted,2026-10-12T14:40:00,,2026-10-12T14:40:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0380,OPP072,Qualified,2026-10-14T13:00:00,,2026-10-14T13:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0381,OPP072,Test drive,2026-10-15T13:00:00,2026-10-16T13:00:00,2026-10-16T13:00:00,Attended,Completed,SO3,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0382,OPP072,Quote sent,2026-10-17T13:00:00,,2026-10-17T13:00:00,Completed,Completed,SO3,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0383,OPP072,Lost,2026-10-24T13:00:00,,2026-10-24T13:00:00,Finance declined,Completed,SO3,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0384,OPP073,First attempt,2026-10-13T13:50:00,,2026-10-13T13:50:00,No response,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0385,OPP073,Lost,2026-10-20T13:00:00,,2026-10-20T13:00:00,Unreachable,Completed,SO1,Record the stated reason and close routine follow-up,SYNTHETIC_OPERATIONS
+ACT0386,OPP074,First attempt,2026-10-14T14:05:00,,2026-10-14T14:05:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0387,OPP074,Contacted,2026-10-14T14:25:00,,2026-10-14T14:25:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0388,OPP074,Qualified,2026-10-16T13:00:00,,2026-10-16T13:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0389,OPP074,Nurture,2026-10-17T13:00:00,,2026-10-17T13:00:00,Completed,Completed,SO2,Agree timing for later purchase,SYNTHETIC_OPERATIONS
+ACT0390,OPP074,Follow-up,2026-10-14T13:00:00,2026-12-15T11:00:00,,Pending,Open,SO2,Reconfirm the agreed purchase timing,SYNTHETIC_OPERATIONS
+ACT0391,OPP075,First attempt,2026-10-15T14:20:00,,2026-10-15T14:20:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0392,OPP075,Contacted,2026-10-15T14:40:00,,2026-10-15T14:40:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0393,OPP075,Qualified,2026-10-17T13:00:00,,2026-10-17T13:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0394,OPP075,Nurture,2026-10-19T10:00:00,,2026-10-19T10:00:00,Completed,Completed,SO3,Agree timing for later purchase,SYNTHETIC_OPERATIONS
+ACT0395,OPP075,Follow-up,2026-10-15T13:00:00,2026-12-15T11:00:00,,Pending,Open,SO3,Reconfirm the agreed purchase timing,SYNTHETIC_OPERATIONS
+ACT0396,OPP076,Follow-up,2026-11-27T13:00:00,2026-11-28T11:00:00,,Pending,Open,SO1,Make the first enquiry response,SYNTHETIC_OPERATIONS
+ACT0397,OPP077,First attempt,2026-11-26T14:05:00,,2026-11-26T14:05:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0398,OPP077,Contacted,2026-11-26T14:25:00,,2026-11-26T14:25:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0399,OPP078,First attempt,2026-11-24T14:20:00,,2026-11-24T14:20:00,Attempt logged,Completed,SO3,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0400,OPP078,Contacted,2026-11-24T14:40:00,,2026-11-24T14:40:00,Two-way conversation,Completed,SO3,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0401,OPP078,Qualified,2026-11-26T13:00:00,,2026-11-26T13:00:00,Completed,Completed,SO3,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0402,OPP078,Follow-up,2026-11-24T13:00:00,2026-11-26T11:00:00,,Pending,Open,SO3,"Review refuelling access, luggage and expected usage",SYNTHETIC_OPERATIONS
+ACT0403,OPP079,First attempt,2026-11-23T10:50:00,,2026-11-23T10:50:00,Attempt logged,Completed,SO1,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0404,OPP079,Contacted,2026-11-23T11:10:00,,2026-11-23T11:10:00,Two-way conversation,Completed,SO1,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0405,OPP079,Qualified,2026-11-24T13:00:00,,2026-11-24T13:00:00,Completed,Completed,SO1,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0406,OPP079,Test drive,2026-11-25T13:00:00,2026-11-26T13:00:00,,No show,No show,SO1,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0407,OPP079,Follow-up,2026-11-22T13:00:00,2026-11-28T11:00:00,,Pending,Open,SO1,Agree the next test drive or purchase discussion,SYNTHETIC_OPERATIONS
+ACT0408,OPP080,First attempt,2026-11-18T14:05:00,,2026-11-18T14:05:00,Attempt logged,Completed,SO2,Respond to the enquiry,SYNTHETIC_OPERATIONS
+ACT0409,OPP080,Contacted,2026-11-18T14:25:00,,2026-11-18T14:25:00,Two-way conversation,Completed,SO2,Discuss purchase need,SYNTHETIC_OPERATIONS
+ACT0410,OPP080,Qualified,2026-11-20T13:00:00,,2026-11-20T13:00:00,Completed,Completed,SO2,"Record budget, usage, timing and needs",SYNTHETIC_OPERATIONS
+ACT0411,OPP080,Test drive,2026-11-21T13:00:00,2026-11-23T10:00:00,2026-11-23T10:00:00,Attended,Completed,SO2,Test the exact shortlisted configuration,SYNTHETIC_OPERATIONS
+ACT0412,OPP080,Quote sent,2026-11-23T13:00:00,,2026-11-23T13:00:00,Completed,Completed,SO2,Review the itemized sample quote,SYNTHETIC_OPERATIONS
+ACT0413,OPP080,Follow-up,2026-11-18T13:00:00,2026-11-30T10:00:00,,Pending,Open,SO2,Obtain a matched competitor quote and review current terms,SYNTHETIC_OPERATIONS

@@ -1,0 +1,4457 @@
+{
+  "checks": [
+    {
+      "name": "OPP001 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP001 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP001 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP001 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP001 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP001 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP001 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP001 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP001 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP002 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP002 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP002 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP002 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP002 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP002 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP002 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP002 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP002 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP003 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP003 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP003 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP003 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP003 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP003 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP003 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP003 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP003 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP004 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP004 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP004 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP004 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP004 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP004 overdue_booking",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP004 primary_queue",
+      "pass": true,
+      "actual": "1. Booking review",
+      "expected": "1. Booking review"
+    },
+    {
+      "name": "OPP004 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP004 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP005 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP005 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP005 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP005 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP005 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP005 overdue_booking",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP005 primary_queue",
+      "pass": true,
+      "actual": "1. Booking review",
+      "expected": "1. Booking review"
+    },
+    {
+      "name": "OPP005 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP005 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP006 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP006 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP006 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP006 overdue_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP006 expired_open_quote",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP006 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP006 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP006 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP006 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP007 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP007 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP007 missing_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP007 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP007 expired_open_quote",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP007 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP007 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP007 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP007 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP008 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP008 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP008 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP008 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP008 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP008 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP008 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP008 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP008 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP009 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP009 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP009 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP009 overdue_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP009 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP009 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP009 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP009 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP009 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP010 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP010 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP010 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP010 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP010 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP010 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP010 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP010 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP010 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP011 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP011 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP011 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP011 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP011 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP011 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP011 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP011 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP011 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP012 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP012 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP012 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP012 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP012 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP012 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP012 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP012 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP012 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP013 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP013 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP013 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP013 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP013 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP013 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP013 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP013 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP013 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP014 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP014 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP014 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP014 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP014 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP014 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP014 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP014 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP014 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP015 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP015 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP015 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP015 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP015 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP015 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP015 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP015 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP015 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP016 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP016 unattempted_breached",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP016 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP016 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP016 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP016 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP016 primary_queue",
+      "pass": true,
+      "actual": "2. First response",
+      "expected": "2. First response"
+    },
+    {
+      "name": "OPP016 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP016 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP017 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP017 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP017 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP017 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP017 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP017 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP017 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP017 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP017 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP018 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP018 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP018 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP018 overdue_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP018 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP018 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP018 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP018 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP018 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP019 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP019 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP019 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP019 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP019 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP019 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP019 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP019 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP019 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP020 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP020 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP020 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP020 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP020 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP020 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP020 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP020 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP020 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP021 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP021 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP021 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP021 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP021 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP021 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP021 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP021 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP021 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP022 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP022 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP022 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP022 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP022 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP022 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP022 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP022 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP022 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP023 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP023 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP023 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP023 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP023 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP023 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP023 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP023 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP023 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP024 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP024 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP024 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP024 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP024 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP024 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP024 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP024 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP024 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP025 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP025 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP025 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP025 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP025 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP025 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP025 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP025 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP025 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP026 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP026 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP026 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP026 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP026 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP026 overdue_booking",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP026 primary_queue",
+      "pass": true,
+      "actual": "1. Booking review",
+      "expected": "1. Booking review"
+    },
+    {
+      "name": "OPP026 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP026 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP027 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP027 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP027 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP027 overdue_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP027 expired_open_quote",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP027 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP027 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP027 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP027 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP028 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP028 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP028 missing_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP028 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP028 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP028 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP028 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP028 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP028 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP029 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP029 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP029 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP029 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP029 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP029 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP029 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP029 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP029 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP030 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP030 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP030 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP030 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP030 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP030 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP030 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP030 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP030 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP031 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP031 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP031 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP031 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP031 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP031 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP031 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP031 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP031 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP032 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP032 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP032 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP032 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP032 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP032 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP032 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP032 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP032 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP033 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP033 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP033 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP033 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP033 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP033 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP033 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP033 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP033 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP034 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP034 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP034 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP034 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP034 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP034 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP034 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP034 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP034 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP035 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP035 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP035 missing_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP035 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP035 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP035 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP035 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP035 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP035 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP036 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP036 unattempted_breached",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP036 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP036 overdue_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP036 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP036 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP036 primary_queue",
+      "pass": true,
+      "actual": "2. First response",
+      "expected": "2. First response"
+    },
+    {
+      "name": "OPP036 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP036 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP037 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP037 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP037 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP037 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP037 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP037 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP037 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP037 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP037 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP038 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP038 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP038 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP038 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP038 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP038 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP038 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP038 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP038 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP039 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP039 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP039 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP039 overdue_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP039 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP039 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP039 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP039 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP039 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP040 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP040 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP040 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP040 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP040 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP040 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP040 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP040 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP040 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP041 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP041 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP041 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP041 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP041 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP041 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP041 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP041 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP041 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP042 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP042 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP042 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP042 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP042 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP042 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP042 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP042 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP042 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP043 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP043 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP043 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP043 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP043 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP043 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP043 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP043 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP043 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP044 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP044 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP044 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP044 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP044 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP044 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP044 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP044 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP044 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP045 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP045 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP045 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP045 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP045 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP045 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP045 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP045 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP045 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP046 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP046 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP046 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP046 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP046 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP046 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP046 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP046 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP046 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP047 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP047 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP047 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP047 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP047 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP047 overdue_booking",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP047 primary_queue",
+      "pass": true,
+      "actual": "1. Booking review",
+      "expected": "1. Booking review"
+    },
+    {
+      "name": "OPP047 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP047 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP048 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP048 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP048 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP048 overdue_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP048 expired_open_quote",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP048 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP048 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP048 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP048 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP049 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP049 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP049 missing_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP049 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP049 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP049 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP049 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP049 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP049 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP050 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP050 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP050 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP050 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP050 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP050 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP050 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP050 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP050 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP051 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP051 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP051 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP051 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP051 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP051 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP051 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP051 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP051 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP052 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP052 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP052 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP052 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP052 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP052 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP052 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP052 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP052 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP053 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP053 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP053 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP053 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP053 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP053 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP053 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP053 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP053 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP054 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP054 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP054 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP054 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP054 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP054 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP054 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP054 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP054 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP055 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP055 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP055 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP055 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP055 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP055 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP055 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP055 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP055 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP056 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP056 unattempted_breached",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP056 missing_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP056 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP056 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP056 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP056 primary_queue",
+      "pass": true,
+      "actual": "2. First response",
+      "expected": "2. First response"
+    },
+    {
+      "name": "OPP056 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP056 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP057 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP057 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP057 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP057 overdue_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP057 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP057 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP057 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP057 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP057 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP058 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP058 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP058 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP058 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP058 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP058 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP058 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP058 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP058 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP059 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP059 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP059 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP059 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP059 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP059 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP059 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP059 historical_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP059 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP060 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP060 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP060 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP060 overdue_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP060 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP060 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP060 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP060 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP060 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP061 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP061 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP061 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP061 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP061 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP061 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP061 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP061 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP061 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP062 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP062 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP062 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP062 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP062 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP062 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP062 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP062 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP062 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP063 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP063 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP063 missing_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP063 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP063 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP063 overdue_booking",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP063 primary_queue",
+      "pass": true,
+      "actual": "1. Booking review",
+      "expected": "1. Booking review"
+    },
+    {
+      "name": "OPP063 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP063 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP064 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP064 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP064 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP064 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP064 expired_open_quote",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP064 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP064 primary_queue",
+      "pass": true,
+      "actual": "4. Quote review",
+      "expected": "4. Quote review"
+    },
+    {
+      "name": "OPP064 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP064 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP065 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP065 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP065 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP065 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP065 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP065 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP065 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP065 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP065 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP066 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP066 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP066 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP066 overdue_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP066 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP066 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP066 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP066 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP066 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP067 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP067 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP067 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP067 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP067 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP067 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP067 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP067 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP067 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP068 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP068 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP068 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP068 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP068 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP068 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP068 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP068 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP068 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP069 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP069 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP069 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP069 overdue_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP069 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP069 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP069 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP069 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP069 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP070 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP070 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP070 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP070 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP070 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP070 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP070 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP070 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP070 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP071 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP071 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP071 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP071 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP071 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP071 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP071 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP071 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP071 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP072 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP072 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP072 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP072 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP072 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP072 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP072 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP072 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP072 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP073 open_contactable",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP073 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP073 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP073 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP073 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP073 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP073 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP073 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP073 active_sla_breach",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP074 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP074 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP074 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP074 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP074 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP074 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP074 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP074 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP074 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP075 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP075 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP075 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP075 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP075 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP075 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP075 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP075 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP075 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP076 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP076 unattempted_breached",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP076 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP076 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP076 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP076 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP076 primary_queue",
+      "pass": true,
+      "actual": "2. First response",
+      "expected": "2. First response"
+    },
+    {
+      "name": "OPP076 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP076 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP077 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP077 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP077 missing_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP077 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP077 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP077 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP077 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP077 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP077 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP078 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP078 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP078 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP078 overdue_action",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP078 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP078 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP078 primary_queue",
+      "pass": true,
+      "actual": "3. Follow-up",
+      "expected": "3. Follow-up"
+    },
+    {
+      "name": "OPP078 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP078 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP079 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP079 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP079 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP079 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP079 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP079 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP079 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP079 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP079 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP080 open_contactable",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP080 unattempted_breached",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP080 missing_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP080 overdue_action",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP080 expired_open_quote",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP080 overdue_booking",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "OPP080 primary_queue",
+      "pass": true,
+      "actual": "Routine",
+      "expected": "Routine"
+    },
+    {
+      "name": "OPP080 historical_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "OPP080 active_sla_breach",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "overdue_booking",
+      "pass": true,
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "name": "unattempted_breached",
+      "pass": true,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "name": "followup_unique",
+      "pass": true,
+      "actual": 19,
+      "expected": 19
+    },
+    {
+      "name": "expired_open_quote",
+      "pass": true,
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "name": "priority_unique",
+      "pass": true,
+      "actual": 26,
+      "expected": 26
+    },
+    {
+      "name": "historical_sla_breaches",
+      "pass": true,
+      "actual": 48,
+      "expected": 48
+    },
+    {
+      "name": "active_sla_breaches",
+      "pass": true,
+      "actual": 31,
+      "expected": 31
+    },
+    {
+      "name": "ready bookings",
+      "pass": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "name": "bookings pending both",
+      "pass": true,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "name": "sample average contribution",
+      "pass": true,
+      "actual": 57500,
+      "expected": 57500
+    },
+    {
+      "name": "scenario additional deliveries",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "scenario fixed cost",
+      "pass": true,
+      "actual": 12000,
+      "expected": 12000
+    },
+    {
+      "name": "scenario net contribution",
+      "pass": true,
+      "actual": 45500,
+      "expected": 45500
+    },
+    {
+      "name": "scenario break even",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "no lift means pilot cost is a loss",
+      "pass": true,
+      "actual": -12000,
+      "expected": -12000
+    },
+    {
+      "name": "missing cost is not zero",
+      "pass": true,
+      "actual": "Input needed",
+      "expected": "Input needed"
+    },
+    {
+      "name": "empty comparison size is not valid",
+      "pass": true,
+      "actual": "Input needed",
+      "expected": "Input needed"
+    },
+    {
+      "name": "zero contribution cannot recover pilot cost",
+      "pass": true,
+      "actual": "Not recovered",
+      "expected": "Not recovered"
+    },
+    {
+      "name": "next action resolves missing flag",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "expired quote remains visible",
+      "pass": true,
+      "actual": "4. Quote review",
+      "expected": "4. Quote review"
+    },
+    {
+      "name": "restored unique priority cases",
+      "pass": true,
+      "actual": 26,
+      "expected": 26
+    },
+    {
+      "name": "restored planning result",
+      "pass": true,
+      "actual": 45500,
+      "expected": 45500
+    }
+  ],
+  "formula_error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+}

@@ -1,0 +1,163 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "candidate count",
+      "pass": true,
+      "actual": 15,
+      "expected": 15
+    },
+    {
+      "name": "published variant price count",
+      "pass": true,
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "name": "no complete local quotes",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "blank costs stay unavailable",
+      "pass": true,
+      "actual": "",
+      "expected": ""
+    },
+    {
+      "name": "initial quote pending",
+      "pass": true,
+      "actual": "Pending",
+      "expected": "Pending"
+    },
+    {
+      "name": "CNG base annual saving",
+      "pass": true,
+      "actual": 73813.18681318681,
+      "expected": 73813.18681318681
+    },
+    {
+      "name": "CNG base payback",
+      "pass": true,
+      "actual": 1.0838171802888195,
+      "expected": 1.0838171802888195
+    },
+    {
+      "name": "zero distance no payback",
+      "pass": true,
+      "actual": "Not recovered",
+      "expected": "Not recovered"
+    },
+    {
+      "name": "zero efficiency not divided",
+      "pass": true,
+      "actual": "Input needed",
+      "expected": "Input needed"
+    },
+    {
+      "name": "zero premium immediate payback",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "partial quote still pending without expiry",
+      "pass": true,
+      "actual": "Pending",
+      "expected": "Pending"
+    },
+    {
+      "name": "complete test quote ready",
+      "pass": true,
+      "actual": "Ready",
+      "expected": "Ready"
+    },
+    {
+      "name": "cash arithmetic",
+      "pass": true,
+      "actual": 1204000,
+      "expected": 1204000
+    },
+    {
+      "name": "ready count updates",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "registration location mismatch flagged",
+      "pass": true,
+      "actual": "Check city",
+      "expected": "Check city"
+    },
+    {
+      "name": "unknown outlet flagged",
+      "pass": true,
+      "actual": "Check outlet",
+      "expected": "Check outlet"
+    },
+    {
+      "name": "missing buyer brief has useful budget status",
+      "pass": true,
+      "actual": "Check brief",
+      "expected": "Check brief"
+    },
+    {
+      "name": "mismatch flagged",
+      "pass": true,
+      "actual": "Reconcile",
+      "expected": "Reconcile"
+    },
+    {
+      "name": "expired quote flagged",
+      "pass": true,
+      "actual": "Expired",
+      "expected": "Expired"
+    },
+    {
+      "name": "wrong buyer brief blocked",
+      "pass": true,
+      "actual": "Check brief",
+      "expected": "Check brief"
+    },
+    {
+      "name": "zero interest monthly repayment",
+      "pass": true,
+      "actual": 15066.666666666666,
+      "expected": 15066.666666666666
+    },
+    {
+      "name": "zero interest complete cash outlay",
+      "pass": true,
+      "actual": 1209000,
+      "expected": 1209000
+    },
+    {
+      "name": "reducing balance EMI",
+      "pass": true,
+      "actual": 19207.32841898652,
+      "expected": 19207.32841898657
+    },
+    {
+      "name": "oversized down payment flagged",
+      "pass": true,
+      "actual": "Check deposit",
+      "expected": "Check deposit"
+    },
+    {
+      "name": "test quote restored to pending",
+      "pass": true,
+      "actual": "Pending",
+      "expected": "Pending"
+    },
+    {
+      "name": "ready count restored",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    }
+  ],
+  "formula_error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
+  "engine": "Artifact Tool calculation engine; workbook not yet checked in native Excel"
+}

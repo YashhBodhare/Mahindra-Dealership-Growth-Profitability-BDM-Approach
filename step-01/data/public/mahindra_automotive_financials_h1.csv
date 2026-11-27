@@ -1,0 +1,4 @@
+metric,scope,prior_period,current_period,prior_value,current_value,unit,change,change_unit,source_id,data_class
+Revenue,Automotive consolidated,2025-04-01 to 2025-09-30,2026-04-01 to 2026-09-30,53170,72144,INR crore,35.69,percent,S03,PUBLIC_REPORTED_WITH_DERIVED_CHANGE
+PBIT,Automotive consolidated,2025-04-01 to 2025-09-30,2026-04-01 to 2026-09-30,4600,5964,INR crore,29.65,percent,S03,PUBLIC_REPORTED_WITH_DERIVED_CHANGE
+Reported PBIT margin,Automotive consolidated,2025-04-01 to 2025-09-30,2026-04-01 to 2026-09-30,8.7,8.3,percent,-0.4,percentage points,S03,PUBLIC_REPORTED_WITH_DERIVED_CHANGE

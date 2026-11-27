@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checks": {
+    "candidate_ids_unique": true,
+    "three_scenario_briefs": true,
+    "candidate_sources_exist": true,
+    "candidate_briefs_exist": true,
+    "fuel_matches_brief": true,
+    "eight_outlets": true,
+    "outlet_sources_exist": true,
+    "published_price_count": true,
+    "no_missing_price_zero_fill": true,
+    "no_sonet_dct_starting_price_assignment": true,
+    "delhi_price_basis_preserved": true,
+    "all_profiles_covered": true,
+    "illustrative_net_saving": true,
+    "illustrative_payback": true,
+    "zero_use_does_not_pay_back": true
+  },
+  "illustrative_annual_saving_inr": 73813.18681318681,
+  "illustrative_payback_years": 1.0838171802888195
+}

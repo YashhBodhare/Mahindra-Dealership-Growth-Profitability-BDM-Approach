@@ -1,0 +1,6 @@
+Email,First name,Last name,Deal name,Pipeline,Deal stage,Project customer ID,Project opportunity ID,Data class,Customer locality,Customer brief,Candidate ID,Competitor candidate ID,On-road budget INR,Annual usage km,Purchase horizon days,Project lead source,Project owner code,Enquiry contact permission,Do not contact flag
+customer004@example.invalid,Sample,customer 004,OPP004 XUV 3XO BF1,Mumbai Thane Retail,Booked,CUS004,OPP004,SYNTHETIC_OPERATIONS,Mumbai suburbs,BF1,A02,A07,1350000,12000,30,Search enquiry,SO1,Allowed,No
+customer007@example.invalid,Sample,customer 007,OPP007 XUV 3XO BF1,Mumbai Thane Retail,Quote sent,CUS007,OPP007,SYNTHETIC_OPERATIONS,Ghodbunder Road,BF1,A01,A06,1350000,12000,30,Search enquiry,SO1,Allowed,No
+customer016@example.invalid,Sample,customer 016,OPP016 XUV 3XO BF1,Mumbai Thane Retail,New,CUS016,OPP016,SYNTHETIC_OPERATIONS,Mumbai suburbs,BF1,A02,A07,1350000,12000,30,Search enquiry,SO1,Allowed,No
+customer017@example.invalid,Sample,customer 017,OPP017 XUV 3XO BF2,Mumbai Thane Retail,Contacted,CUS017,OPP017,SYNTHETIC_OPERATIONS,Thane West,BF2,M01,M02,1150000,10000,30,Search enquiry,SO2,Allowed,No
+customer018@example.invalid,Sample,customer 018,OPP018 XUV 3XO BF3,Mumbai Thane Retail,Qualified,CUS018,OPP018,SYNTHETIC_OPERATIONS,Mulund,BF3,C01,C03,1300000,18000,30,Search enquiry,SO3,Allowed,No

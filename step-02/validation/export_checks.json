@@ -1,0 +1,14 @@
+{
+  "candidate_count": true,
+  "price_count": true,
+  "ready_count": true,
+  "blank_quote_cash": true,
+  "blank_emi": true,
+  "test_quote_evidence_removed": true,
+  "cng_net_saving": true,
+  "cng_payback": true,
+  "exported_formula_errors_absent": true,
+  "candidate_filter_table_exported": true,
+  "quote_dropdowns_exported": true,
+  "candidate_frozen_panes_exported": true
+}

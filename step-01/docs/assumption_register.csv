@@ -1,0 +1,7 @@
+assumption_id,subject,working_choice,limitation
+A01,Operating unit,One reference dealership serving Mumbai Thane,Project scope choice; no named dealer engagement asserted
+A02,Revenue ambition,No arbitrary crore target,Set from local capacity and transaction evidence
+A03,Dealer contribution,Unknown actual values,Use labelled low base high scenarios only after cost fields are defined
+A04,Sample volumes,No national to local scaling,"Choose record count for workflow and analytical coverage, not estimated dealer market share"
+A05,Sample relationships,Illustrative and documented,Patterns inserted by generation rules cannot validate real business causes
+A06,CRM transaction amounts,Keep invoice amount and contribution separate,A booking or high value quotation does not establish realised contribution

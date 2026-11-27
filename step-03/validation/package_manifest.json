@@ -1,0 +1,129 @@
+{
+  "files": [
+    {
+      "path": "Mahindra_BDM_Step_03_CRM_and_Sales_Baseline.xlsx",
+      "bytes": 115795,
+      "sha256": "09db3225209427a74426f9033bbe9adc8cb33428e00e76de88b583c23b097806"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5285,
+      "sha256": "28f18303c3d25878c08ff17ecd5842b0cc4f36793da2c964e5b4ff63c3ce3700"
+    },
+    {
+      "path": "data/activities.csv",
+      "bytes": 62426,
+      "sha256": "8b13f8d0f316b163077d5fda55ab5f498d93db290ef70effc8edee58fc40cdc6"
+    },
+    {
+      "path": "data/contacts.csv",
+      "bytes": 9663,
+      "sha256": "32839c8746ad1042c5ac418a2db21070a0329e14e89d5bae4fb868b74f20a737"
+    },
+    {
+      "path": "data/crm_sample.json",
+      "bytes": 368126,
+      "sha256": "7b0bdc23eebcddeddf9048824aacb8799e04608e799d250665c8c99b44db2e3f"
+    },
+    {
+      "path": "data/hubspot_contact_deal_demo.csv",
+      "bytes": 16672,
+      "sha256": "dd0de7a358cab2894ff088eee6f297770736996ff4208eee9790298eb489824c"
+    },
+    {
+      "path": "data/hubspot_trial_five_demo.csv",
+      "bytes": 1335,
+      "sha256": "ca6824ca12ec8881c76dce293a87ebd93a26a826e35b022ace814e575d417689"
+    },
+    {
+      "path": "data/opportunities.csv",
+      "bytes": 23279,
+      "sha256": "2287b99e43ebe11342896e0a30840fc19d703de44985272e2ffac0841b5962f3"
+    },
+    {
+      "path": "data/orders.csv",
+      "bytes": 4443,
+      "sha256": "69b7d6f075833c7c94d57885129535e35f5bc5b1893d89bfdca1d959ece4efaf"
+    },
+    {
+      "path": "data/owners.csv",
+      "bytes": 74,
+      "sha256": "39fc35954309064943c7c84f56f944ac1bfe8c7bbe73a3c8a828aa3338d5ce70"
+    },
+    {
+      "path": "data/quotes.csv",
+      "bytes": 5890,
+      "sha256": "b6e97ac4e13cfefcfc7f4855adcdd448d1269d27e20d86630b69b8c1a319bf4a"
+    },
+    {
+      "path": "data/sources.csv",
+      "bytes": 305,
+      "sha256": "9a5704216093044c47b719e3ef316b67ede3ff00824af0e14022e5302373de58"
+    },
+    {
+      "path": "data/stages.csv",
+      "bytes": 1292,
+      "sha256": "8e666d9aa7d53bff266af8f6a15f9ce3c0c7d2c59b0e5d0692516fea9c0a170b"
+    },
+    {
+      "path": "data/step2_reference.json",
+      "bytes": 7994,
+      "sha256": "682769f733bc7f5d5101e24fc0129e0319fac62abc31ff32cc6961e2f3ee77e0"
+    },
+    {
+      "path": "docs/bdm_operating_playbook.md",
+      "bytes": 12039,
+      "sha256": "02448759616bb6dafaaacaf0ec4b84f77dbc7234133beea6f7eea72269b33784"
+    },
+    {
+      "path": "docs/crm_setup_and_import.md",
+      "bytes": 6868,
+      "sha256": "9b47a51df858c74fea1692ba242d714075e3947f44721e3fb95bb2a1d2a15345"
+    },
+    {
+      "path": "docs/data_dictionary.csv",
+      "bytes": 9400,
+      "sha256": "c56f550759e268d1705afa91764474f09fb639e74c48509ab31642256c004363"
+    },
+    {
+      "path": "docs/data_model_and_provenance.md",
+      "bytes": 4323,
+      "sha256": "c884030d07aad93edc38ce851983fb8f3b327670188e8a157176d2bf67a7e10a"
+    },
+    {
+      "path": "docs/metric_definitions.md",
+      "bytes": 5302,
+      "sha256": "b153ebb02272556613d2be04f809887a73f2e63f079000fc0f3b4f7c4c041a1b"
+    },
+    {
+      "path": "scripts/document_schema.py",
+      "bytes": 7463,
+      "sha256": "6b310d5061932fd87fe53c66c5cb6787a044b8aa80ea7ab975c408e706f627a3"
+    },
+    {
+      "path": "scripts/generate_sample.mjs",
+      "bytes": 17513,
+      "sha256": "a740435eecac019ece052fab8c421acfff6dba2d3a40beec4cdb52f27c750263"
+    },
+    {
+      "path": "scripts/validate_data.py",
+      "bytes": 9131,
+      "sha256": "ac3d5e3379243d6b8cfee2f9374a6a22e07d3310939af4a52d6589035ebb9234"
+    },
+    {
+      "path": "validation/data_checks.json",
+      "bytes": 180087,
+      "sha256": "39e990f99b267c1f9cabfe4e31c227b6affda50a5ac7cd84d10a29f230b2cd27"
+    },
+    {
+      "path": "validation/source_metrics.json",
+      "bytes": 363,
+      "sha256": "730eb3a0b2950a4fd9125a77abff8b61e0f6514c45d7ae132b8f51487f301ed2"
+    },
+    {
+      "path": "validation/workbook_checks.json",
+      "bytes": 109835,
+      "sha256": "74ad9c67dc6e21d864189504b257dc92f3e9a98a482ee12a49891c2eb036044e"
+    }
+  ]
+}

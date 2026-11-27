@@ -1,0 +1,6 @@
+decision_id,decision,basis,qualification,source_ids
+D09,Lead BF1 comparison with REVX EDGE AT; retain REVX M(O) AT as a value alternative.,EDGE rear camera is documented and advertised prices differ by INR 60000.,Confirm customer priority and actual quote; feature lists differ.,P01;P03;P04
+D10,Keep gearbox type visible in every automatic comparison.,Nexon AMT DCA and Venue or Sonet DCT are distinct catalogue choices.,Customer test drive determines suitability; no unsupported reliability ranking.,P05;P06;P09;P10
+D11,Use a usage and payback conversation for the CNG brief.,Three catalogue candidates are identified; running cost depends on actual usage and assumptions.,Calculator inputs are illustrative and must be replaced with customer evidence.,P02;P05;P06;P08
+D12,Keep public price benchmarks separate from local quotation totals.,Brezza page is Delhi based; Sonet trim starting MSRP is not an automatic price.,No all brand price winner or local margin ranking is established.,P07;P08;P11
+D13,Benchmark test drive convenience and response as part of the sales offer.,A local Kia dealer advertises home or office test drives and a 30 minute callback.,Collect response timestamps before claiming actual service performance.,L06

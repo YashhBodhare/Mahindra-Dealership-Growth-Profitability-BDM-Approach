@@ -1,0 +1,5423 @@
+{
+  "checks": [
+    {
+      "name": "unique_enquiries",
+      "pass": true,
+      "actual": 80,
+      "expected": 80
+    },
+    {
+      "name": "mature_enquiries",
+      "pass": true,
+      "actual": 60,
+      "expected": 60
+    },
+    {
+      "name": "recent_enquiries",
+      "pass": true,
+      "actual": 20,
+      "expected": 20
+    },
+    {
+      "name": "qualified_30d",
+      "pass": true,
+      "actual": 55,
+      "expected": 55
+    },
+    {
+      "name": "booked_30d",
+      "pass": true,
+      "actual": 23,
+      "expected": 23
+    },
+    {
+      "name": "delivered_30d",
+      "pass": true,
+      "actual": 16,
+      "expected": 16
+    },
+    {
+      "name": "delivered_conversion_30d",
+      "pass": true,
+      "actual": 0.26666666666666666,
+      "expected": 0.26666666666666666
+    },
+    {
+      "name": "sample_contribution_30d",
+      "pass": true,
+      "actual": 920000,
+      "expected": 920000
+    },
+    {
+      "name": "overdue_actions",
+      "pass": true,
+      "actual": 12,
+      "expected": 12
+    },
+    {
+      "name": "missing_actions",
+      "pass": true,
+      "actual": 7,
+      "expected": 7
+    },
+    {
+      "name": "response_sla_breached",
+      "pass": true,
+      "actual": 48,
+      "expected": 48
+    },
+    {
+      "name": "source enquiry totals reconcile",
+      "pass": true,
+      "actual": 60,
+      "expected": 60
+    },
+    {
+      "name": "source delivery totals reconcile",
+      "pass": true,
+      "actual": 16,
+      "expected": 16
+    },
+    {
+      "name": "source conversion totals reconcile",
+      "pass": true,
+      "actual": 0.26666666666666666,
+      "expected": 0.26666666666666666
+    },
+    {
+      "name": "working minutes OPP001",
+      "pass": true,
+      "actual": 15.000000003492433,
+      "expected": 15
+    },
+    {
+      "name": "SLA OPP001",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP001",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP001",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP001",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP001",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP001",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP001",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP001",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP001",
+      "pass": true,
+      "actual": 54000,
+      "expected": 54000
+    },
+    {
+      "name": "stage evidence OPP001",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP002",
+      "pass": true,
+      "actual": 29.99999999999997,
+      "expected": 30
+    },
+    {
+      "name": "SLA OPP002",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP002",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP002",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP002",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP002",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP002",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP002",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP002",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP002",
+      "pass": true,
+      "actual": 58000,
+      "expected": 58000
+    },
+    {
+      "name": "stage evidence OPP002",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP003",
+      "pass": true,
+      "actual": 44.99999999650751,
+      "expected": 45
+    },
+    {
+      "name": "SLA OPP003",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP003",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP003",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP003",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP003",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP003",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP003",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP003",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP003",
+      "pass": true,
+      "actual": 62000,
+      "expected": 62000
+    },
+    {
+      "name": "stage evidence OPP003",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP004",
+      "pass": true,
+      "actual": 15.000000003492433,
+      "expected": 15
+    },
+    {
+      "name": "SLA OPP004",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP004",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP004",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP004",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP004",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP004",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP004",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP004",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP004",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP004",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP005",
+      "pass": true,
+      "actual": 29.99999999999997,
+      "expected": 30
+    },
+    {
+      "name": "SLA OPP005",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP005",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP005",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP005",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP005",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP005",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP005",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP005",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP005",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP005",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP006",
+      "pass": true,
+      "actual": 44.99999999650751,
+      "expected": 45
+    },
+    {
+      "name": "SLA OPP006",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP006",
+      "pass": true,
+      "actual": "Overdue",
+      "expected": "Overdue"
+    },
+    {
+      "name": "qualified_within_window OPP006",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP006",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP006",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP006",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP006",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP006",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP006",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP006",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP007",
+      "pass": true,
+      "actual": 15.000000003492433,
+      "expected": 15
+    },
+    {
+      "name": "SLA OPP007",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP007",
+      "pass": true,
+      "actual": "Missing action",
+      "expected": "Missing action"
+    },
+    {
+      "name": "qualified_within_window OPP007",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP007",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP007",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP007",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP007",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP007",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP007",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP007",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP008",
+      "pass": true,
+      "actual": 29.99999999999997,
+      "expected": 30
+    },
+    {
+      "name": "SLA OPP008",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP008",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP008",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP008",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP008",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP008",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP008",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP008",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP008",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP008",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP009",
+      "pass": true,
+      "actual": 44.99999999650751,
+      "expected": 45
+    },
+    {
+      "name": "SLA OPP009",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP009",
+      "pass": true,
+      "actual": "Overdue",
+      "expected": "Overdue"
+    },
+    {
+      "name": "qualified_within_window OPP009",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP009",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP009",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP009",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP009",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP009",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP009",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP009",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP010",
+      "pass": true,
+      "actual": 15.000000003492433,
+      "expected": 15
+    },
+    {
+      "name": "SLA OPP010",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP010",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP010",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP010",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP010",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP010",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP010",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP010",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP010",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP010",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP011",
+      "pass": true,
+      "actual": 29.99999999999997,
+      "expected": 30
+    },
+    {
+      "name": "SLA OPP011",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP011",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP011",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_booked_within_window OPP011",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP011",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP011",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP011",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP011",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP011",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP011",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP012",
+      "pass": true,
+      "actual": 44.99999999650751,
+      "expected": 45
+    },
+    {
+      "name": "SLA OPP012",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP012",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP012",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP012",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP012",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP012",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP012",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP012",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP012",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP012",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP013",
+      "pass": true,
+      "actual": 15.000000003492433,
+      "expected": 15
+    },
+    {
+      "name": "SLA OPP013",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP013",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP013",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP013",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP013",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP013",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP013",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP013",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP013",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP013",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP014",
+      "pass": true,
+      "actual": 29.99999999999997,
+      "expected": 30
+    },
+    {
+      "name": "SLA OPP014",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP014",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP014",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP014",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP014",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP014",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP014",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP014",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP014",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP014",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP015",
+      "pass": true,
+      "actual": 44.99999999650751,
+      "expected": 45
+    },
+    {
+      "name": "SLA OPP015",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP015",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP015",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP015",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP015",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP015",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP015",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP015",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP015",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP015",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP016",
+      "pass": true,
+      "actual": 539.9999999999999,
+      "expected": 540
+    },
+    {
+      "name": "SLA OPP016",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP016",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP016",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_booked_within_window OPP016",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP016",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP016",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP016",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP016",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP016",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP016",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP017",
+      "pass": true,
+      "actual": 29.99999999999997,
+      "expected": 30
+    },
+    {
+      "name": "SLA OPP017",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP017",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP017",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_booked_within_window OPP017",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP017",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP017",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP017",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP017",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP017",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP017",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP018",
+      "pass": true,
+      "actual": 44.99999999650751,
+      "expected": 45
+    },
+    {
+      "name": "SLA OPP018",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP018",
+      "pass": true,
+      "actual": "Overdue",
+      "expected": "Overdue"
+    },
+    {
+      "name": "qualified_within_window OPP018",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP018",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP018",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP018",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP018",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP018",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP018",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP018",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP019",
+      "pass": true,
+      "actual": 15.000000003492433,
+      "expected": 15
+    },
+    {
+      "name": "SLA OPP019",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP019",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP019",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP019",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP019",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP019",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP019",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP019",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP019",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP019",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP020",
+      "pass": true,
+      "actual": 29.99999999999997,
+      "expected": 30
+    },
+    {
+      "name": "SLA OPP020",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP020",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP020",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP020",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP020",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP020",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP020",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP020",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP020",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP020",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP021",
+      "pass": true,
+      "actual": 10.000000001164153,
+      "expected": 10
+    },
+    {
+      "name": "SLA OPP021",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP021",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP021",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP021",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP021",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP021",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP021",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP021",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP021",
+      "pass": true,
+      "actual": 54000,
+      "expected": 54000
+    },
+    {
+      "name": "stage evidence OPP021",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP022",
+      "pass": true,
+      "actual": 24.999999997671694,
+      "expected": 25
+    },
+    {
+      "name": "SLA OPP022",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP022",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP022",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP022",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP022",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP022",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP022",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP022",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP022",
+      "pass": true,
+      "actual": 58000,
+      "expected": 58000
+    },
+    {
+      "name": "stage evidence OPP022",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP023",
+      "pass": true,
+      "actual": 39.999999994179234,
+      "expected": 40
+    },
+    {
+      "name": "SLA OPP023",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP023",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP023",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP023",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP023",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP023",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP023",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP023",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP023",
+      "pass": true,
+      "actual": 62000,
+      "expected": 62000
+    },
+    {
+      "name": "stage evidence OPP023",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP024",
+      "pass": true,
+      "actual": 9.999999997671667,
+      "expected": 10
+    },
+    {
+      "name": "SLA OPP024",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP024",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP024",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP024",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP024",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP024",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP024",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP024",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP024",
+      "pass": true,
+      "actual": 54000,
+      "expected": 54000
+    },
+    {
+      "name": "stage evidence OPP024",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP025",
+      "pass": true,
+      "actual": 24.999999997671694,
+      "expected": 25
+    },
+    {
+      "name": "SLA OPP025",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP025",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP025",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP025",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP025",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP025",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP025",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP025",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP025",
+      "pass": true,
+      "actual": 58000,
+      "expected": 58000
+    },
+    {
+      "name": "stage evidence OPP025",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP026",
+      "pass": true,
+      "actual": 39.999999994179234,
+      "expected": 40
+    },
+    {
+      "name": "SLA OPP026",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP026",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP026",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP026",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP026",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP026",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP026",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP026",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP026",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP026",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP027",
+      "pass": true,
+      "actual": 10.000000001164153,
+      "expected": 10
+    },
+    {
+      "name": "SLA OPP027",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP027",
+      "pass": true,
+      "actual": "Overdue",
+      "expected": "Overdue"
+    },
+    {
+      "name": "qualified_within_window OPP027",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP027",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP027",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP027",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP027",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP027",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP027",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP027",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP028",
+      "pass": true,
+      "actual": 24.999999997671694,
+      "expected": 25
+    },
+    {
+      "name": "SLA OPP028",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP028",
+      "pass": true,
+      "actual": "Missing action",
+      "expected": "Missing action"
+    },
+    {
+      "name": "qualified_within_window OPP028",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP028",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP028",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP028",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP028",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP028",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP028",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP028",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP029",
+      "pass": true,
+      "actual": 39.999999994179234,
+      "expected": 40
+    },
+    {
+      "name": "SLA OPP029",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP029",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP029",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP029",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP029",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP029",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP029",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP029",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP029",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP029",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP030",
+      "pass": true,
+      "actual": 10.000000001164153,
+      "expected": 10
+    },
+    {
+      "name": "SLA OPP030",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP030",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP030",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_booked_within_window OPP030",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP030",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP030",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP030",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP030",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP030",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP030",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP031",
+      "pass": true,
+      "actual": 25.000000004656584,
+      "expected": 25
+    },
+    {
+      "name": "SLA OPP031",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP031",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP031",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP031",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP031",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP031",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP031",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP031",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP031",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP031",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP032",
+      "pass": true,
+      "actual": 39.999999994179234,
+      "expected": 40
+    },
+    {
+      "name": "SLA OPP032",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP032",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP032",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP032",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP032",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP032",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP032",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP032",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP032",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP032",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP033",
+      "pass": true,
+      "actual": 10.000000001164153,
+      "expected": 10
+    },
+    {
+      "name": "SLA OPP033",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP033",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP033",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP033",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP033",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP033",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP033",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP033",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP033",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP033",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP034",
+      "pass": true,
+      "actual": 24.999999997671694,
+      "expected": 25
+    },
+    {
+      "name": "SLA OPP034",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP034",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP034",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP034",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP034",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP034",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP034",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP034",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP034",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP034",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP035",
+      "pass": true,
+      "actual": 39.999999994179234,
+      "expected": 40
+    },
+    {
+      "name": "SLA OPP035",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP035",
+      "pass": true,
+      "actual": "Missing action",
+      "expected": "Missing action"
+    },
+    {
+      "name": "qualified_within_window OPP035",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP035",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP035",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP035",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP035",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP035",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP035",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP035",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP036",
+      "pass": true,
+      "actual": 479.9999999965075,
+      "expected": 480
+    },
+    {
+      "name": "SLA OPP036",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP036",
+      "pass": true,
+      "actual": "Overdue",
+      "expected": "Overdue"
+    },
+    {
+      "name": "qualified_within_window OPP036",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_booked_within_window OPP036",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP036",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP036",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP036",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP036",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP036",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP036",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP037",
+      "pass": true,
+      "actual": 24.999999997671694,
+      "expected": 25
+    },
+    {
+      "name": "SLA OPP037",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP037",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP037",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_booked_within_window OPP037",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP037",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP037",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP037",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP037",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP037",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP037",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP038",
+      "pass": true,
+      "actual": 39.999999994179234,
+      "expected": 40
+    },
+    {
+      "name": "SLA OPP038",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP038",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP038",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP038",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP038",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP038",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP038",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP038",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP038",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP038",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP039",
+      "pass": true,
+      "actual": 9.999999997671667,
+      "expected": 10
+    },
+    {
+      "name": "SLA OPP039",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP039",
+      "pass": true,
+      "actual": "Overdue",
+      "expected": "Overdue"
+    },
+    {
+      "name": "qualified_within_window OPP039",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP039",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP039",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP039",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP039",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP039",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP039",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP039",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP040",
+      "pass": true,
+      "actual": 24.999999997671694,
+      "expected": 25
+    },
+    {
+      "name": "SLA OPP040",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP040",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP040",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP040",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP040",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP040",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP040",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP040",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP040",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP040",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP041",
+      "pass": true,
+      "actual": 20.000000002328306,
+      "expected": 20
+    },
+    {
+      "name": "SLA OPP041",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP041",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP041",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP041",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP041",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP041",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP041",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP041",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP041",
+      "pass": true,
+      "actual": 54000,
+      "expected": 54000
+    },
+    {
+      "name": "stage evidence OPP041",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP042",
+      "pass": true,
+      "actual": 34.99999999883585,
+      "expected": 35
+    },
+    {
+      "name": "SLA OPP042",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP042",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP042",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP042",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP042",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP042",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP042",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP042",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP042",
+      "pass": true,
+      "actual": 58000,
+      "expected": 58000
+    },
+    {
+      "name": "stage evidence OPP042",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP043",
+      "pass": true,
+      "actual": 49.99999999534339,
+      "expected": 50
+    },
+    {
+      "name": "SLA OPP043",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP043",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP043",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP043",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP043",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP043",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP043",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP043",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP043",
+      "pass": true,
+      "actual": 62000,
+      "expected": 62000
+    },
+    {
+      "name": "stage evidence OPP043",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP044",
+      "pass": true,
+      "actual": 19.99999999883582,
+      "expected": 20
+    },
+    {
+      "name": "SLA OPP044",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP044",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP044",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP044",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP044",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP044",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP044",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP044",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP044",
+      "pass": true,
+      "actual": 54000,
+      "expected": 54000
+    },
+    {
+      "name": "stage evidence OPP044",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP045",
+      "pass": true,
+      "actual": 34.99999999883585,
+      "expected": 35
+    },
+    {
+      "name": "SLA OPP045",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP045",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP045",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP045",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP045",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP045",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP045",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP045",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP045",
+      "pass": true,
+      "actual": 58000,
+      "expected": 58000
+    },
+    {
+      "name": "stage evidence OPP045",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP046",
+      "pass": true,
+      "actual": 49.99999999534339,
+      "expected": 50
+    },
+    {
+      "name": "SLA OPP046",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP046",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP046",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP046",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP046",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP046",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP046",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP046",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP046",
+      "pass": true,
+      "actual": 62000,
+      "expected": 62000
+    },
+    {
+      "name": "stage evidence OPP046",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP047",
+      "pass": true,
+      "actual": 20.000000002328306,
+      "expected": 20
+    },
+    {
+      "name": "SLA OPP047",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP047",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP047",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP047",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP047",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP047",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP047",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP047",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP047",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP047",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP048",
+      "pass": true,
+      "actual": 34.99999999883585,
+      "expected": 35
+    },
+    {
+      "name": "SLA OPP048",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP048",
+      "pass": true,
+      "actual": "Overdue",
+      "expected": "Overdue"
+    },
+    {
+      "name": "qualified_within_window OPP048",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP048",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP048",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP048",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP048",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP048",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP048",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP048",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP049",
+      "pass": true,
+      "actual": 49.99999999534339,
+      "expected": 50
+    },
+    {
+      "name": "SLA OPP049",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP049",
+      "pass": true,
+      "actual": "Missing action",
+      "expected": "Missing action"
+    },
+    {
+      "name": "qualified_within_window OPP049",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP049",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP049",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP049",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP049",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP049",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP049",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP049",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP050",
+      "pass": true,
+      "actual": 20.000000002328306,
+      "expected": 20
+    },
+    {
+      "name": "SLA OPP050",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP050",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP050",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP050",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP050",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP050",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP050",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP050",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP050",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP050",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP051",
+      "pass": true,
+      "actual": 34.99999999534336,
+      "expected": 35
+    },
+    {
+      "name": "SLA OPP051",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP051",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP051",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP051",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP051",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP051",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP051",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP051",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP051",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP051",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP052",
+      "pass": true,
+      "actual": 49.99999999534339,
+      "expected": 50
+    },
+    {
+      "name": "SLA OPP052",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP052",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP052",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP052",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP052",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP052",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP052",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP052",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP052",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP052",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP053",
+      "pass": true,
+      "actual": 20.000000002328306,
+      "expected": 20
+    },
+    {
+      "name": "SLA OPP053",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP053",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP053",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP053",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP053",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP053",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP053",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP053",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP053",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP053",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP054",
+      "pass": true,
+      "actual": 34.99999999883585,
+      "expected": 35
+    },
+    {
+      "name": "SLA OPP054",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP054",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP054",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_booked_within_window OPP054",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP054",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP054",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP054",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP054",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP054",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP054",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP055",
+      "pass": true,
+      "actual": 49.99999999534339,
+      "expected": 50
+    },
+    {
+      "name": "SLA OPP055",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP055",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP055",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP055",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP055",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP055",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP055",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP055",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP055",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP055",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP056",
+      "pass": true,
+      "actual": 419.99999999999994,
+      "expected": 420
+    },
+    {
+      "name": "SLA OPP056",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP056",
+      "pass": true,
+      "actual": "Missing action",
+      "expected": "Missing action"
+    },
+    {
+      "name": "qualified_within_window OPP056",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_booked_within_window OPP056",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP056",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP056",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP056",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP056",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP056",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP056",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP057",
+      "pass": true,
+      "actual": 34.99999999883585,
+      "expected": 35
+    },
+    {
+      "name": "SLA OPP057",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP057",
+      "pass": true,
+      "actual": "Overdue",
+      "expected": "Overdue"
+    },
+    {
+      "name": "qualified_within_window OPP057",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_booked_within_window OPP057",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP057",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP057",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP057",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP057",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP057",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP057",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP058",
+      "pass": true,
+      "actual": 49.99999999534339,
+      "expected": 50
+    },
+    {
+      "name": "SLA OPP058",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP058",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP058",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP058",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP058",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP058",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP058",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP058",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP058",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP058",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP059",
+      "pass": true,
+      "actual": 19.99999999883582,
+      "expected": 20
+    },
+    {
+      "name": "SLA OPP059",
+      "pass": true,
+      "actual": "Met",
+      "expected": "Met"
+    },
+    {
+      "name": "action OPP059",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP059",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP059",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP059",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP059",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP059",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP059",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP059",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP059",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP060",
+      "pass": true,
+      "actual": 34.99999999883585,
+      "expected": 35
+    },
+    {
+      "name": "SLA OPP060",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP060",
+      "pass": true,
+      "actual": "Overdue",
+      "expected": "Overdue"
+    },
+    {
+      "name": "qualified_within_window OPP060",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP060",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP060",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP060",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP060",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP060",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP060",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP060",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP061",
+      "pass": true,
+      "actual": 50.000000005820766,
+      "expected": 50
+    },
+    {
+      "name": "SLA OPP061",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP061",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP061",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP061",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP061",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP061",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP061",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP061",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP061",
+      "pass": true,
+      "actual": 54000,
+      "expected": 54000
+    },
+    {
+      "name": "stage evidence OPP061",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP062",
+      "pass": true,
+      "actual": 65.0000000023283,
+      "expected": 65
+    },
+    {
+      "name": "SLA OPP062",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP062",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP062",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP062",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP062",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP062",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP062",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP062",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "contribution OPP062",
+      "pass": true,
+      "actual": 58000,
+      "expected": 58000
+    },
+    {
+      "name": "stage evidence OPP062",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP063",
+      "pass": true,
+      "actual": 79.99999999883585,
+      "expected": 80
+    },
+    {
+      "name": "SLA OPP063",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP063",
+      "pass": true,
+      "actual": "Missing action",
+      "expected": "Missing action"
+    },
+    {
+      "name": "qualified_within_window OPP063",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP063",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP063",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP063",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP063",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "delivered_within_window OPP063",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP063",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP063",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP064",
+      "pass": true,
+      "actual": 50.00000000232828,
+      "expected": 50
+    },
+    {
+      "name": "SLA OPP064",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP064",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP064",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP064",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP064",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP064",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP064",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP064",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP064",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP064",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP065",
+      "pass": true,
+      "actual": 65.0000000023283,
+      "expected": 65
+    },
+    {
+      "name": "SLA OPP065",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP065",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP065",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP065",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP065",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP065",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP065",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP065",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP065",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP065",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP066",
+      "pass": true,
+      "actual": 79.99999999883585,
+      "expected": 80
+    },
+    {
+      "name": "SLA OPP066",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP066",
+      "pass": true,
+      "actual": "Overdue",
+      "expected": "Overdue"
+    },
+    {
+      "name": "qualified_within_window OPP066",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP066",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP066",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP066",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP066",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP066",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP066",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP066",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP067",
+      "pass": true,
+      "actual": 50.000000005820766,
+      "expected": 50
+    },
+    {
+      "name": "SLA OPP067",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP067",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP067",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP067",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP067",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP067",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP067",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP067",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP067",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP067",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP068",
+      "pass": true,
+      "actual": 65.0000000023283,
+      "expected": 65
+    },
+    {
+      "name": "SLA OPP068",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP068",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP068",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP068",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP068",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP068",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP068",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP068",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP068",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP068",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP069",
+      "pass": true,
+      "actual": 79.99999999883585,
+      "expected": 80
+    },
+    {
+      "name": "SLA OPP069",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP069",
+      "pass": true,
+      "actual": "Overdue",
+      "expected": "Overdue"
+    },
+    {
+      "name": "qualified_within_window OPP069",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_booked_within_window OPP069",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP069",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP069",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP069",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP069",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP069",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP069",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP070",
+      "pass": true,
+      "actual": 50.000000005820766,
+      "expected": 50
+    },
+    {
+      "name": "SLA OPP070",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP070",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP070",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP070",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP070",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP070",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP070",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP070",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP070",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP070",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP071",
+      "pass": true,
+      "actual": 64.99999999883582,
+      "expected": 65
+    },
+    {
+      "name": "SLA OPP071",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP071",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP071",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP071",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP071",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP071",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP071",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP071",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP071",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP071",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP072",
+      "pass": true,
+      "actual": 79.99999999883585,
+      "expected": 80
+    },
+    {
+      "name": "SLA OPP072",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP072",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP072",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP072",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP072",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP072",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP072",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP072",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP072",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP072",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP073",
+      "pass": true,
+      "actual": 50.000000005820766,
+      "expected": 50
+    },
+    {
+      "name": "SLA OPP073",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP073",
+      "pass": true,
+      "actual": "Closed",
+      "expected": "Closed"
+    },
+    {
+      "name": "qualified_within_window OPP073",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_booked_within_window OPP073",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP073",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP073",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP073",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP073",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP073",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP073",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP074",
+      "pass": true,
+      "actual": 65.0000000023283,
+      "expected": 65
+    },
+    {
+      "name": "SLA OPP074",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP074",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP074",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP074",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP074",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP074",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP074",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP074",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP074",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP074",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP075",
+      "pass": true,
+      "actual": 79.99999999883585,
+      "expected": 80
+    },
+    {
+      "name": "SLA OPP075",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP075",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP075",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP075",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP075",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP075",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP075",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP075",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP075",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP075",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP076",
+      "pass": true,
+      "actual": 360.0000000034924,
+      "expected": 360
+    },
+    {
+      "name": "SLA OPP076",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP076",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP076",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_booked_within_window OPP076",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP076",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP076",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP076",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP076",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP076",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP076",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP077",
+      "pass": true,
+      "actual": 65.0000000023283,
+      "expected": 65
+    },
+    {
+      "name": "SLA OPP077",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP077",
+      "pass": true,
+      "actual": "Missing action",
+      "expected": "Missing action"
+    },
+    {
+      "name": "qualified_within_window OPP077",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_booked_within_window OPP077",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP077",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP077",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP077",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP077",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP077",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP077",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP078",
+      "pass": true,
+      "actual": 79.99999999883585,
+      "expected": 80
+    },
+    {
+      "name": "SLA OPP078",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP078",
+      "pass": true,
+      "actual": "Overdue",
+      "expected": "Overdue"
+    },
+    {
+      "name": "qualified_within_window OPP078",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP078",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "test_drive_attended_within_window OPP078",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP078",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP078",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP078",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP078",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP078",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP079",
+      "pass": true,
+      "actual": 50.00000000232828,
+      "expected": 50
+    },
+    {
+      "name": "SLA OPP079",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP079",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP079",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP079",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP079",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "quote_within_window OPP079",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "booked_within_window OPP079",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP079",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP079",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP079",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "working minutes OPP080",
+      "pass": true,
+      "actual": 65.0000000023283,
+      "expected": 65
+    },
+    {
+      "name": "SLA OPP080",
+      "pass": true,
+      "actual": "Breached",
+      "expected": "Breached"
+    },
+    {
+      "name": "action OPP080",
+      "pass": true,
+      "actual": "Scheduled",
+      "expected": "Scheduled"
+    },
+    {
+      "name": "qualified_within_window OPP080",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_booked_within_window OPP080",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "test_drive_attended_within_window OPP080",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "quote_within_window OPP080",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "booked_within_window OPP080",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "delivered_within_window OPP080",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "contribution OPP080",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stage evidence OPP080",
+      "pass": true,
+      "actual": "Recorded",
+      "expected": "Recorded"
+    },
+    {
+      "name": "SLA threshold changes review count",
+      "pass": true,
+      "actual": 74,
+      "expected": 74
+    },
+    {
+      "name": "zero accessory is a valid input",
+      "pass": true,
+      "actual": "number",
+      "expected": "number"
+    },
+    {
+      "name": "missing accessory blocks quote total",
+      "pass": true,
+      "actual": "",
+      "expected": ""
+    },
+    {
+      "name": "missing quote input remains visible",
+      "pass": true,
+      "actual": "Missing inputs",
+      "expected": "Missing inputs"
+    },
+    {
+      "name": "zero realization is not missing",
+      "pass": true,
+      "actual": "number",
+      "expected": "number"
+    },
+    {
+      "name": "missing delivered economics blocks summary",
+      "pass": true,
+      "actual": "Missing economics",
+      "expected": "Missing economics"
+    },
+    {
+      "name": "completed designated task requires replacement",
+      "pass": true,
+      "actual": "Replace completed task",
+      "expected": "Replace completed task"
+    },
+    {
+      "name": "shorter window excludes later deliveries",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "restored delivered contribution",
+      "pass": true,
+      "actual": 920000,
+      "expected": 920000
+    }
+  ],
+  "formula_error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+}

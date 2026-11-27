@@ -1,0 +1,81 @@
+customer_id,customer_name,email,locality,preferred_channel,enquiry_contact_permission,do_not_contact,marketing_opt_in,data_class
+CUS001,Sample customer 001,customer001@example.invalid,Thane West,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS002,Sample customer 002,customer002@example.invalid,Mulund,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS003,Sample customer 003,customer003@example.invalid,Ghodbunder Road,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS004,Sample customer 004,customer004@example.invalid,Mumbai suburbs,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS005,Sample customer 005,customer005@example.invalid,Thane West,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS006,Sample customer 006,customer006@example.invalid,Mulund,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS007,Sample customer 007,customer007@example.invalid,Ghodbunder Road,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS008,Sample customer 008,customer008@example.invalid,Mumbai suburbs,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS009,Sample customer 009,customer009@example.invalid,Thane West,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS010,Sample customer 010,customer010@example.invalid,Mulund,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS011,Sample customer 011,customer011@example.invalid,Ghodbunder Road,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS012,Sample customer 012,customer012@example.invalid,Mumbai suburbs,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS013,Sample customer 013,customer013@example.invalid,Thane West,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS014,Sample customer 014,customer014@example.invalid,Mulund,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS015,Sample customer 015,customer015@example.invalid,Ghodbunder Road,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS016,Sample customer 016,customer016@example.invalid,Mumbai suburbs,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS017,Sample customer 017,customer017@example.invalid,Thane West,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS018,Sample customer 018,customer018@example.invalid,Mulund,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS019,Sample customer 019,customer019@example.invalid,Ghodbunder Road,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS020,Sample customer 020,customer020@example.invalid,Mumbai suburbs,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS021,Sample customer 021,customer021@example.invalid,Thane West,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS022,Sample customer 022,customer022@example.invalid,Mulund,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS023,Sample customer 023,customer023@example.invalid,Ghodbunder Road,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS024,Sample customer 024,customer024@example.invalid,Mumbai suburbs,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS025,Sample customer 025,customer025@example.invalid,Thane West,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS026,Sample customer 026,customer026@example.invalid,Mulund,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS027,Sample customer 027,customer027@example.invalid,Ghodbunder Road,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS028,Sample customer 028,customer028@example.invalid,Mumbai suburbs,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS029,Sample customer 029,customer029@example.invalid,Thane West,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS030,Sample customer 030,customer030@example.invalid,Mulund,Phone,Declined,Yes,Not recorded,SYNTHETIC_OPERATIONS
+CUS031,Sample customer 031,customer031@example.invalid,Ghodbunder Road,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS032,Sample customer 032,customer032@example.invalid,Mumbai suburbs,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS033,Sample customer 033,customer033@example.invalid,Thane West,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS034,Sample customer 034,customer034@example.invalid,Mulund,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS035,Sample customer 035,customer035@example.invalid,Ghodbunder Road,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS036,Sample customer 036,customer036@example.invalid,Mumbai suburbs,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS037,Sample customer 037,customer037@example.invalid,Thane West,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS038,Sample customer 038,customer038@example.invalid,Mulund,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS039,Sample customer 039,customer039@example.invalid,Ghodbunder Road,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS040,Sample customer 040,customer040@example.invalid,Mumbai suburbs,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS041,Sample customer 041,customer041@example.invalid,Thane West,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS042,Sample customer 042,customer042@example.invalid,Mulund,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS043,Sample customer 043,customer043@example.invalid,Ghodbunder Road,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS044,Sample customer 044,customer044@example.invalid,Mumbai suburbs,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS045,Sample customer 045,customer045@example.invalid,Thane West,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS046,Sample customer 046,customer046@example.invalid,Mulund,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS047,Sample customer 047,customer047@example.invalid,Ghodbunder Road,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS048,Sample customer 048,customer048@example.invalid,Mumbai suburbs,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS049,Sample customer 049,customer049@example.invalid,Thane West,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS050,Sample customer 050,customer050@example.invalid,Mulund,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS051,Sample customer 051,customer051@example.invalid,Ghodbunder Road,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS052,Sample customer 052,customer052@example.invalid,Mumbai suburbs,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS053,Sample customer 053,customer053@example.invalid,Thane West,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS054,Sample customer 054,customer054@example.invalid,Mulund,Email,Unknown,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS055,Sample customer 055,customer055@example.invalid,Ghodbunder Road,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS056,Sample customer 056,customer056@example.invalid,Mumbai suburbs,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS057,Sample customer 057,customer057@example.invalid,Thane West,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS058,Sample customer 058,customer058@example.invalid,Mulund,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS059,Sample customer 059,customer059@example.invalid,Ghodbunder Road,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS060,Sample customer 060,customer060@example.invalid,Mumbai suburbs,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS061,Sample customer 061,customer061@example.invalid,Thane West,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS062,Sample customer 062,customer062@example.invalid,Mulund,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS063,Sample customer 063,customer063@example.invalid,Ghodbunder Road,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS064,Sample customer 064,customer064@example.invalid,Mumbai suburbs,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS065,Sample customer 065,customer065@example.invalid,Thane West,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS066,Sample customer 066,customer066@example.invalid,Mulund,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS067,Sample customer 067,customer067@example.invalid,Ghodbunder Road,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS068,Sample customer 068,customer068@example.invalid,Mumbai suburbs,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS069,Sample customer 069,customer069@example.invalid,Thane West,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS070,Sample customer 070,customer070@example.invalid,Mulund,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS071,Sample customer 071,customer071@example.invalid,Ghodbunder Road,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS072,Sample customer 072,customer072@example.invalid,Mumbai suburbs,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS073,Sample customer 073,customer073@example.invalid,Thane West,Phone,Unknown,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS074,Sample customer 074,customer074@example.invalid,Mulund,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS075,Sample customer 075,customer075@example.invalid,Ghodbunder Road,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS076,Sample customer 076,customer076@example.invalid,Mumbai suburbs,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS077,Sample customer 077,customer077@example.invalid,Thane West,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS078,Sample customer 078,customer078@example.invalid,Mulund,WhatsApp,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS079,Sample customer 079,customer079@example.invalid,Ghodbunder Road,Phone,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS
+CUS080,Sample customer 080,customer080@example.invalid,Mumbai suburbs,Email,Allowed,No,Not recorded,SYNTHETIC_OPERATIONS

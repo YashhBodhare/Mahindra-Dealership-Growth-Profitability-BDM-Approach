@@ -1,0 +1,17 @@
+record_id,model_reported,fuel_group_reported,sales_oct_2025,sales_oct_2026,unit,geography,measure,data_class,source_id,source_page,quality,accessed_date
+S01-01,Thar+Thar Roxx,Diesel,10973,11294,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-02,Thar+Thar Roxx,Petrol,1056,662,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-03,KUV100,Diesel,0,0,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-04,KUV100,Petrol,0,0,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-05,XUV3XO and XUV400,Diesel and Electric,3543,3962,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-06,XUV3XO,Petrol & CNG,8846,6942,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-07,XUV300,Petrol,0,0,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-08,Bolero,Diesel,14343,12348,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-09,Marazzo,Diesel,2,0,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-10,Scorpio,Diesel,16973,18577,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-11,Scorpio,Petrol,907,776,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-12,XUV700,Diesel,7766,0,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-13,XUV700,Petrol,2373,0,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-14,XUV7XO,Diesel,0,7699,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-15,XUV7XO,Petrol,0,2555,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28
+S01-16,Electric Origin SUV,Electric,4842,8523,vehicles,India domestic,Manufacturer reported sales,PUBLIC_REPORTED,S01,2,Reported unaudited,2026-11-28

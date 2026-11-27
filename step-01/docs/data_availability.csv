@@ -1,0 +1,10 @@
+dataset,status,data_class,source_ids,business_use
+National October UV sales,Available,PUBLIC_REPORTED,S01;S02,Demand context and reconciliation
+Automotive H1 financial results,Available,PUBLIC_REPORTED,S03,Business scale and margin context
+Original five model inputs,Available,SUPPLIED_UNVERIFIED_REFERENCE,U01,Reference calculation only
+Mumbai Thane model retail sales,Not collected,LOCAL_EVIDENCE_PENDING,,Dealership performance
+Local matched variant quotations,Not collected,LOCAL_EVIDENCE_PENDING,,Competitive offer assessment
+Dealer transaction contribution,Not supplied,LOCAL_EVIDENCE_PENDING,,Actual model profitability
+Lead and activity histories,Not supplied,LOCAL_EVIDENCE_PENDING,,CRM conversion and response analysis
+Customer interviews and lost reasons,Not collected,LOCAL_EVIDENCE_PENDING,,Cause and objection validation
+Sample CRM opportunities,Designed for later generation,SYNTHETIC_PLANNED,,Workflow demonstration and test coverage

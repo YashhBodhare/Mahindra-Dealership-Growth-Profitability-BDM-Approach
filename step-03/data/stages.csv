@@ -1,0 +1,11 @@
+stage_order,stage,category,entry_gate,bdm_action
+1,New,Open,"Unique enquiry, source, contact link and owner exist.",Assign owner and make the first attempt.
+2,Contacted,Open,A two-way substantive conversation is logged.,"Capture budget, usage, timing and purchase needs."
+3,Qualified,Open,"Budget, annual usage, purchase horizon and needs are captured.",Confirm configuration and arrange a suitable test drive.
+4,Test drive booked,Open,"Appointment, date and responsible owner are recorded.",Confirm attendance and vehicle availability.
+5,Test drive completed,Open,Attendance and driving feedback are recorded.,Resolve fit concerns and issue a dated quotation.
+6,Quote sent,Open,Itemized dated quote and validity are recorded.,"Review budget, competitor terms and next decision."
+7,Booked,Open,Booking/order record and a promised date exist.,Confirm finance and vehicle allocation before promising delivery.
+8,Delivered,Won,Delivery and complete sample finance inputs are recorded.,Reconcile contribution and close the opportunity.
+9,Lost,Lost,"Loss date, coded reason and supporting explanation are recorded.",Close routine follow-up and retain the reason.
+10,Nurture,Open,Later purchase timing and permitted next contact are recorded.,Agree a follow-up date suited to the purchase horizon.

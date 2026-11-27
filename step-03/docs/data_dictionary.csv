@@ -1,0 +1,74 @@
+entity,field,type,unit,required_when,definition
+contacts,customer_id,text,,At record creation,Stable anonymous customer key. Foreign key from opportunities to contacts.
+contacts,customer_name,text,,At record creation,Sample customer display label. No real customer name is used.
+contacts,email,text,,At record creation,Unique demonstration contact key using the non-contactable example.invalid domain.
+contacts,locality,text,,At record creation,Constructed customer catchment. Not a measured geographic demand distribution.
+contacts,preferred_channel,text,,At record creation,Customer conversation channel recorded for the scenario.
+contacts,enquiry_contact_permission,text,,At record creation,"Allowed, Declined or Unknown for enquiry follow-up. Separate from marketing opt-in."
+contacts,do_not_contact,text,,At record creation,Suppression flag. Yes prevents routine sales follow-up.
+contacts,marketing_opt_in,text,,At record creation,Marketing subscription/permission is not established by this demonstration dataset.
+contacts,data_class,text,,At record creation,SYNTHETIC_OPERATIONS for every operational row.
+opportunities,opportunity_id,text,,At record creation,"Stable key for one distinct vehicle purchase intent, not each activity or form submission."
+opportunities,customer_id,text,,At record creation,Stable anonymous customer key. Foreign key from opportunities to contacts.
+opportunities,created_at_ist,datetime (IST),,At record creation,Original acquisition timestamp. Owns the cohort and must not be replaced by an import timestamp.
+opportunities,source_id,text,,At record creation,"First recorded enquiry source, linked to sources.csv."
+opportunities,campaign_id,text,,At record creation,Constructed acquisition campaign key retained for later marketing analysis.
+opportunities,owner_id,text,,At record creation,Accountable sample sales owner. SO codes are not actual CRM user IDs.
+opportunities,brief_id,text,,At record creation,"BF1/BF2/BF3 buyer scenario from Step 2, refined by customer-specific fields."
+opportunities,candidate_id,text,,At record creation,Exact selected Mahindra candidate ID from the Step 2 reference.
+opportunities,competitor_candidate_id,text,,At record creation,Exact competitor candidate ID for the same buyer profile. Does not assert complete equivalence.
+opportunities,on_road_budget_inr,number,INR,At record creation,Customer all-in budget. Not recognized revenue or deal profit.
+opportunities,annual_km,number,km/year,At record creation,Expected customer annual driving distance used for qualification.
+opportunities,purchase_horizon_days,number,days,At record creation,Days from acquisition to intended purchase. Used to distinguish nurture timing.
+opportunities,must_haves,text,,At record creation,"Configuration, comfort, practicality or ownership requirements stated in the scenario."
+opportunities,needed_by_ist,datetime (IST),,At record creation,Scenario customer need-by date. Separate from promised dealer delivery.
+opportunities,stage,text,,At record creation,Current opportunity stage; historical events remain on activities.
+opportunities,stage_entered_at_ist,datetime (IST),,At record creation,Timestamp of entry into the current stage.
+opportunities,finance_status,text,,At record creation,Recorded finance dependency. An approval is not delivery.
+opportunities,stock_status,text,,At record creation,Recorded vehicle allocation dependency. A candidate listing does not establish local stock.
+opportunities,blocker,text,,At record creation,Current sales dependency; closed opportunities are labelled Closed.
+opportunities,loss_reason,text,,Lost stage,"Coded reason required for a Lost opportunity, including a cancelled booking."
+opportunities,closed_at_ist,datetime (IST),,Lost or Delivered stage,Outcome timestamp for Delivered or Lost.
+opportunities,current_quote_id,text,,Quote sent or later selling stage,Explicit foreign key to the selected current quote for this opportunity.
+opportunities,next_action_id,text,,Contactable open opportunity,Explicit foreign key to one designated next open follow-up task. Other activities remain separate.
+opportunities,data_class,text,,At record creation,SYNTHETIC_OPERATIONS for every operational row.
+activities,activity_id,text,,At record creation,Stable primary key for the activity/event/task.
+activities,opportunity_id,text,,At record creation,"Stable key for one distinct vehicle purchase intent, not each activity or form submission."
+activities,type,text,,At record creation,"First attempt, Contacted, Qualified, Test drive, Quote sent, Booked, Delivered, Lost, Nurture or Follow-up."
+activities,event_at_ist,datetime (IST),,At record creation,When the event or task was recorded; a test-drive row uses the appointment-booking time.
+activities,scheduled_at_ist,datetime (IST),,Appointment or designated next task,Planned appointment or task due time. May be after the reporting cutoff.
+activities,completed_at_ist,datetime (IST),,Completed event or attended appointment,Actual completion/engagement time. Blank for an uncompleted task or no-show appointment.
+activities,outcome,text,,At record creation,"Observed scenario event result, including Attended, No show or two-way conversation."
+activities,status,text,,At record creation,"Activity state or order state, according to the owning entity."
+activities,owner_id,text,,At record creation,Accountable sample sales owner. SO codes are not actual CRM user IDs.
+activities,action,text,,At record creation,Specific task or completed commercial action attached to the opportunity.
+activities,data_class,text,,At record creation,SYNTHETIC_OPERATIONS for every operational row.
+quotes,quote_id,text,,At record creation,Stable sample quote key. Orders and current-quote references point to it.
+quotes,opportunity_id,text,,At record creation,"Stable key for one distinct vehicle purchase intent, not each activity or form submission."
+quotes,candidate_id,text,,At record creation,Exact selected Mahindra candidate ID from the Step 2 reference.
+quotes,issued_at_ist,datetime (IST),,At record creation,When the sample itemized quote was issued.
+quotes,valid_until_ist,datetime (IST),,At record creation,End of sample quote validity. Its expiry does not automatically make the opportunity Lost.
+quotes,ex_showroom_inr,number,INR,At record creation,Scenario customer quote component seeded from a Step 2 public candidate anchor. Not an actual dealer quote.
+quotes,registration_inr,number,INR,At record creation,Assumed customer registration component. No current tax rate is asserted.
+quotes,insurance_inr,number,INR,At record creation,Assumed customer insurance premium. Not dealer ancillary net income.
+quotes,accessories_inr,number,INR,At record creation,Assumed optional customer accessories amount. Zero is confirmed none; blank is unknown.
+quotes,discount_inr,number,INR,At record creation,Assumed unconditional customer quote discount; subtracted once from the quoted total.
+quotes,written_total_inr,number,INR,At record creation,Independent sample written quote total used to reconcile calculated cash payable.
+quotes,evidence_reference,text,,At record creation,"DEMO-QUOTE identifier, not evidence of a real quotation or dealer interaction."
+quotes,terms_confirmed,text,,At record creation,Scenario confirmation of the quote terms. Live evidence remains to be collected.
+quotes,data_class,text,,At record creation,SYNTHETIC_OPERATIONS for every operational row.
+orders,order_id,text,,At record creation,Stable booking/order key linked to its opportunity and quote.
+orders,opportunity_id,text,,At record creation,"Stable key for one distinct vehicle purchase intent, not each activity or form submission."
+orders,quote_id,text,,At record creation,Stable sample quote key. Orders and current-quote references point to it.
+orders,booked_at_ist,datetime (IST),,At record creation,Customer booking timestamp. Does not establish delivered revenue or profit.
+orders,promised_delivery_at_ist,datetime (IST),,At record creation,"Scenario dealer commitment, distinct from the customer need-by date."
+orders,status,text,,At record creation,"Activity state or order state, according to the owning entity."
+orders,cancelled_at_ist,datetime (IST),,Cancelled order,Cancellation timestamp for a Cancelled order.
+orders,delivered_at_ist,datetime (IST),,Delivered order,Actual scenario delivery timestamp; required before contribution can be recognized here.
+orders,net_vehicle_realization_inr,number,INR,Delivered order,Assumed finance realization net of recoverable tax and already net of vehicle discounts.
+orders,dealer_acquisition_cost_inr,number,INR,Delivered order,Assumed dealer acquisition cost on the same net tax basis as realization.
+orders,recognized_incentives_inr,number,INR,Delivered order,Assumed recognized incentive income after any relevant reversals.
+orders,ancillary_net_income_inr,number,INR,Delivered order,Assumed ancillary net income. Not gross insurance premium or financing principal.
+orders,variable_selling_delivery_cost_inr,number,INR,Delivered order,Assumed attributable variable transaction costs. Fixed overhead and campaign costs are excluded.
+orders,economics_basis,text,,At record creation,Explicit finance basis and assumption status for all sample orders.
+orders,data_class,text,,At record creation,SYNTHETIC_OPERATIONS for every operational row.

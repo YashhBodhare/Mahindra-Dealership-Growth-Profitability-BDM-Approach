@@ -1,0 +1,4 @@
+brief_id,buyer_situation,fuel,transmission,on_road_cap_inr,annual_km,must_haves,starting_action,data_class
+BF1,Daily driving with an automatic,Petrol,Clutch free automatic,1350000,12000,Rear camera; comfortable test drive; suitable family seating,Compare EDGE AT and selected automatic rivals; verify camera on value alternatives,ANALYST_DEFINED_BUYER_SCENARIO
+BF2,Family upgrade with manual acceptable,Petrol,Manual,1150000,10000,Budget fit; rear camera; family seating and luggage fit,Obtain full local price; compare equipment and engine trade offs,ANALYST_DEFINED_BUYER_SCENARIO
+BF3,Higher use with CNG access,CNG,Manual,1300000,18000,Factory CNG; acceptable luggage use; practical refuelling; payback within ownership period,Compare MX EDGE CNG with Nexon and Brezza CNG after a usage discussion,ANALYST_DEFINED_BUYER_SCENARIO

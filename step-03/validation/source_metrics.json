@@ -1,0 +1,15 @@
+{
+  "unique_enquiries": 80,
+  "mature_enquiries": 60,
+  "recent_enquiries": 20,
+  "delivered_30d": 16,
+  "delivered_conversion_30d": 0.26666666666666666,
+  "qualified_30d": 55,
+  "booked_30d": 23,
+  "sample_contribution_30d": 920000,
+  "overdue_actions": 12,
+  "missing_actions": 7,
+  "response_sla_breached": 48,
+  "open_bookings": 5,
+  "cancelled_bookings": 2
+}

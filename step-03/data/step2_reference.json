@@ -1,0 +1,220 @@
+{
+  "as_of": "2026-11-28",
+  "briefs": [
+    {
+      "brief_id": "BF1",
+      "buyer_situation": "Daily driving with an automatic",
+      "fuel": "Petrol",
+      "transmission": "Clutch free automatic",
+      "on_road_cap_inr": 1350000,
+      "annual_km": 12000,
+      "must_haves": "Rear camera; comfortable test drive; suitable family seating",
+      "starting_action": "Compare EDGE AT and selected automatic rivals; verify camera on value alternatives",
+      "data_class": "ANALYST_DEFINED_BUYER_SCENARIO"
+    },
+    {
+      "brief_id": "BF2",
+      "buyer_situation": "Family upgrade with manual acceptable",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "on_road_cap_inr": 1150000,
+      "annual_km": 10000,
+      "must_haves": "Budget fit; rear camera; family seating and luggage fit",
+      "starting_action": "Obtain full local price; compare equipment and engine trade offs",
+      "data_class": "ANALYST_DEFINED_BUYER_SCENARIO"
+    },
+    {
+      "brief_id": "BF3",
+      "buyer_situation": "Higher use with CNG access",
+      "fuel": "CNG",
+      "transmission": "Manual",
+      "on_road_cap_inr": 1300000,
+      "annual_km": 18000,
+      "must_haves": "Factory CNG; acceptable luggage use; practical refuelling; payback within ownership period",
+      "starting_action": "Compare MX EDGE CNG with Nexon and Brezza CNG after a usage discussion",
+      "data_class": "ANALYST_DEFINED_BUYER_SCENARIO"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "A01",
+      "brief_id": "BF1",
+      "vehicle": "Mahindra XUV 3XO",
+      "variant": "REVX EDGE Petrol AT",
+      "fuel": "Petrol",
+      "transmission": "Automatic AT",
+      "advertised_ex_showroom_inr": 1059000,
+      "price_basis": "Mumbai advertised / OEM announcement",
+      "source_ids": "P01;P02",
+      "source_url": "https://www.mahindra.com/news-room/press-release/en/mahindra-expands-xuv-3xo-revx-line-up-introduces-xuv-3xo-revx-edge-with-a-starting-price-of-rupees-9.39-lakh"
+    },
+    {
+      "candidate_id": "A02",
+      "brief_id": "BF1",
+      "vehicle": "Mahindra XUV 3XO",
+      "variant": "REVX M(O) Petrol AT",
+      "fuel": "Petrol",
+      "transmission": "Automatic AT",
+      "advertised_ex_showroom_inr": 999000,
+      "price_basis": "Mumbai page / OEM product page",
+      "source_ids": "P02;P03;P04",
+      "source_url": "https://auto.mahindra.com/suv/xuv-3xo/xuv3xo-price-in-mumbai.html"
+    },
+    {
+      "candidate_id": "A03",
+      "brief_id": "BF1",
+      "vehicle": "Tata Nexon",
+      "variant": "Pure + AMT 1.2",
+      "fuel": "Petrol",
+      "transmission": "AMT",
+      "advertised_ex_showroom_inr": null,
+      "price_basis": "Variant price not retrieved",
+      "source_ids": "P05;P06",
+      "source_url": "https://tatamotors-prod.adobecqms.net/content/tml/pv/in/en/nexon/ice/price.html"
+    },
+    {
+      "candidate_id": "A04",
+      "brief_id": "BF1",
+      "vehicle": "Tata Nexon",
+      "variant": "Creative DCA 1.2",
+      "fuel": "Petrol",
+      "transmission": "DCA dual clutch",
+      "advertised_ex_showroom_inr": null,
+      "price_basis": "Variant price not retrieved",
+      "source_ids": "P05;P06",
+      "source_url": "https://tatamotors-prod.adobecqms.net/content/tml/pv/in/en/nexon/ice/price.html"
+    },
+    {
+      "candidate_id": "A05",
+      "brief_id": "BF1",
+      "vehicle": "Maruti Suzuki Brezza",
+      "variant": "VXI AT",
+      "fuel": "Petrol",
+      "transmission": "Automatic AT",
+      "advertised_ex_showroom_inr": 1060900,
+      "price_basis": "Delhi introductory starting price effective 24 Jul 2026",
+      "source_ids": "P07",
+      "source_url": "https://www.marutisuzuki.com/arena/brezza/price"
+    },
+    {
+      "candidate_id": "A06",
+      "brief_id": "BF1",
+      "vehicle": "Hyundai Venue",
+      "variant": "HX5 Turbo DCT",
+      "fuel": "Petrol",
+      "transmission": "7 speed DCT",
+      "advertised_ex_showroom_inr": null,
+      "price_basis": "Variant price not retrieved",
+      "source_ids": "P09",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/venue/price"
+    },
+    {
+      "candidate_id": "A07",
+      "brief_id": "BF1",
+      "vehicle": "Kia Sonet",
+      "variant": "HTK(O) G1.0 T GDi 7DCT",
+      "fuel": "Petrol",
+      "transmission": "7 speed DCT",
+      "advertised_ex_showroom_inr": null,
+      "price_basis": "DCT price not retrieved",
+      "source_ids": "P10;P11",
+      "source_url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/brochure/Sonet_Wild_Reborn_Brochure_2026_Desktop.pdf"
+    },
+    {
+      "candidate_id": "M01",
+      "brief_id": "BF2",
+      "vehicle": "Mahindra XUV 3XO",
+      "variant": "REVX EDGE Petrol MT",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "advertised_ex_showroom_inr": 939000,
+      "price_basis": "Mumbai advertised / OEM announcement",
+      "source_ids": "P01;P02",
+      "source_url": "https://www.mahindra.com/news-room/press-release/en/mahindra-expands-xuv-3xo-revx-line-up-introduces-xuv-3xo-revx-edge-with-a-starting-price-of-rupees-9.39-lakh"
+    },
+    {
+      "candidate_id": "M02",
+      "brief_id": "BF2",
+      "vehicle": "Tata Nexon",
+      "variant": "Pure + 1.2 MT",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "advertised_ex_showroom_inr": null,
+      "price_basis": "Variant price not retrieved",
+      "source_ids": "P05;P06",
+      "source_url": "https://tatamotors-prod.adobecqms.net/content/tml/pv/in/en/nexon/ice/price.html"
+    },
+    {
+      "candidate_id": "M03",
+      "brief_id": "BF2",
+      "vehicle": "Maruti Suzuki Brezza",
+      "variant": "VXI Turbo MT",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "advertised_ex_showroom_inr": null,
+      "price_basis": "Variant price not retrieved",
+      "source_ids": "P07",
+      "source_url": "https://www.marutisuzuki.com/arena/brezza/price"
+    },
+    {
+      "candidate_id": "M04",
+      "brief_id": "BF2",
+      "vehicle": "Hyundai Venue",
+      "variant": "HX4 1.2 MPi MT",
+      "fuel": "Petrol",
+      "transmission": "5 speed manual",
+      "advertised_ex_showroom_inr": null,
+      "price_basis": "Variant price not retrieved",
+      "source_ids": "P09",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/venue/price"
+    },
+    {
+      "candidate_id": "M05",
+      "brief_id": "BF2",
+      "vehicle": "Kia Sonet",
+      "variant": "HTK(O) G1.2 5MT",
+      "fuel": "Petrol",
+      "transmission": "5 speed manual",
+      "advertised_ex_showroom_inr": null,
+      "price_basis": "Exact powertrain price not isolated",
+      "source_ids": "P10;P11",
+      "source_url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/brochure/Sonet_Wild_Reborn_Brochure_2026_Desktop.pdf"
+    },
+    {
+      "candidate_id": "C01",
+      "brief_id": "BF3",
+      "vehicle": "Mahindra XUV 3XO",
+      "variant": "MX EDGE CNG MT",
+      "fuel": "CNG",
+      "transmission": "Manual",
+      "advertised_ex_showroom_inr": 999000,
+      "price_basis": "Mumbai advertised price",
+      "source_ids": "P02",
+      "source_url": "https://auto.mahindra.com/suv/xuv-3xo/xuv3xo-price-in-mumbai.html"
+    },
+    {
+      "candidate_id": "C02",
+      "brief_id": "BF3",
+      "vehicle": "Tata Nexon",
+      "variant": "Pure + CNG 6MT",
+      "fuel": "CNG",
+      "transmission": "6 speed manual",
+      "advertised_ex_showroom_inr": null,
+      "price_basis": "Variant price not retrieved",
+      "source_ids": "P05;P06",
+      "source_url": "https://tatamotors-prod.adobecqms.net/content/tml/pv/in/en/nexon/ice/price.html"
+    },
+    {
+      "candidate_id": "C03",
+      "brief_id": "BF3",
+      "vehicle": "Maruti Suzuki Brezza",
+      "variant": "VXI CNG MT",
+      "fuel": "CNG",
+      "transmission": "Manual",
+      "advertised_ex_showroom_inr": 999000,
+      "price_basis": "Delhi introductory starting price effective 24 Jul 2026",
+      "source_ids": "P08",
+      "source_url": "https://www.marutisuzuki.com/arena/brezza/price?filter=s-cng&transmission=manual"
+    }
+  ]
+}
