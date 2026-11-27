@@ -34,10 +34,10 @@ The primary commercial measure is **incremental contribution from delivered vehi
 
 | Step | BDM question | Work prepared | Key documents |
 |---|---|---|---|
-| **1. Establish the commercial mandate** | What growth decision are we supporting, and what evidence will justify it? | Problem statement, market scope, proposed stakeholders, national business context, contribution definition and initial hypotheses | [Commercial mandate](bdm/step-01/docs/01_commercial_mandate.md), [Word document](bdm/step-01/Mahindra_BDM_Step_01_Commercial_Mandate.docx), [Step 1 index](bdm/step-01/README.md) |
-| **2. Understand competition and buyer needs** | Which competing configurations and buying concerns matter to the target customer? | Three buyer profiles, 15 variant candidates, eight outlet listings, qualification questions, sales response cards and a local quote protocol | [Competitive workbook](bdm/step-02/Mahindra_BDM_Step_02_Competitive_Analysis.xlsx), [buyer briefs](bdm/step-02/data/buyer_briefs.csv), [sales response cards](bdm/step-02/docs/sales_response_cards.md), [Step 2 index](bdm/step-02/README.md) |
-| **3. Organize and measure the sales pipeline** | Who owns each opportunity, what should happen next, and what prevents delivery? | Customer/opportunity registers, sales stages, activities, quotations, bookings, delivery records, follow-up rules and a cohort baseline | [CRM workbook](bdm/step-03/Mahindra_BDM_Step_03_CRM_and_Sales_Baseline.xlsx), [operating playbook](bdm/step-03/docs/bdm_operating_playbook.md), [CRM setup guide](bdm/step-03/docs/crm_setup_and_import.md), [Step 3 index](bdm/step-03/README.md) |
-| **4. Diagnose and prioritize commercial actions** | Which cases deserve attention first, and which intervention should we test? | Deduplicated exception queue, competing explanations, commercial priorities, recommendation, pilot design and planning economics | [Priorities workbook](bdm/step-04/Mahindra_BDM_Step_04_Priorities_and_Pilot.xlsx), [BDM recommendation](bdm/step-04/docs/bdm_recommendation.md), [pilot brief](bdm/step-04/docs/pilot_brief.md), [Step 4 index](bdm/step-04/README.md) |
+| **1. Establish the commercial mandate** | What growth decision are we supporting, and what evidence will justify it? | Problem statement, market scope, proposed stakeholders, national business context, contribution definition and initial hypotheses | [Commercial mandate](step-01/docs/01_commercial_mandate.md), [Word document](step-01/Mahindra_BDM_Step_01_Commercial_Mandate.docx), [Step 1 index](step-01/README.md) |
+| **2. Understand competition and buyer needs** | Which competing configurations and buying concerns matter to the target customer? | Three buyer profiles, 15 variant candidates, eight outlet listings, qualification questions, sales response cards and a local quote protocol | [Competitive workbook](step-02/Mahindra_BDM_Step_02_Competitive_Analysis.xlsx), [buyer briefs](step-02/data/buyer_briefs.csv), [sales response cards](step-02/docs/sales_response_cards.md), [Step 2 index](step-02/README.md) |
+| **3. Organize and measure the sales pipeline** | Who owns each opportunity, what should happen next, and what prevents delivery? | Customer/opportunity registers, sales stages, activities, quotations, bookings, delivery records, follow-up rules and a cohort baseline | [CRM workbook](step-03/Mahindra_BDM_Step_03_CRM_and_Sales_Baseline.xlsx), [operating playbook](step-03/docs/bdm_operating_playbook.md), [CRM setup guide](step-03/docs/crm_setup_and_import.md), [Step 3 index](step-03/README.md) |
+| **4. Diagnose and prioritize commercial actions** | Which cases deserve attention first, and which intervention should we test? | Deduplicated exception queue, competing explanations, commercial priorities, recommendation, pilot design and planning economics | [Priorities workbook](step-04/Mahindra_BDM_Step_04_Priorities_and_Pilot.xlsx), [BDM recommendation](step-04/docs/bdm_recommendation.md), [pilot brief](step-04/docs/pilot_brief.md), [Step 4 index](step-04/README.md) |
 
 These steps document the BDM's analysis and proposed decisions. Local customer interviews, written dealer quotations, live CRM deployment and pilot execution remain to be completed.
 
@@ -92,7 +92,7 @@ Three overdue bookings already show finance approved and stock allocated. A BDM 
 5. **Test additional owner reminders.** Prepare a prospective comparison of standard service with standard service plus reminder support. Measure delivered outcomes and incremental contribution after additional cost.
 6. **Validate larger commercial investments.** Source cost, customer reasons, exact demand and approved economics are needed before increasing acquisition spend, changing vehicle allocation or introducing broad discounts.
 
-The [full recommendation](bdm/step-04/docs/bdm_recommendation.md) records supporting case IDs, competing explanations and options considered. The [pilot brief](bdm/step-04/docs/pilot_brief.md) defines eligibility, ownership, observation periods, costs and evaluation rules. The financial workbook contains editable planning assumptions; its scenario values are not achieved sales or profit improvements.
+The [full recommendation](step-04/docs/bdm_recommendation.md) records supporting case IDs, competing explanations and options considered. The [pilot brief](step-04/docs/pilot_brief.md) defines eligibility, ownership, observation periods, costs and evaluation rules. The financial workbook contains editable planning assumptions; its scenario values are not achieved sales or profit improvements.
 
 ## Tools supporting the BDM work
 
@@ -110,7 +110,7 @@ This phase delivers a defined commercial decision, a buyer-focused competitive c
 
 The contribution demonstrated is **commercial reasoning and decision preparation**. A live business would still need to validate customer explanations, transaction economics and implementation results before claiming increased revenue or profit.
 
-The next professional handoff is documented in the [handoff brief](bdm/step-04/docs/role_handoff.md). The BA will validate process and requirements, the data analyst will deepen the investigation and reporting, and marketing will develop acquisition and message tests where justified. Those are later phases of the wider project.
+The next professional handoff is documented in the [handoff brief](step-04/docs/role_handoff.md). The BA will validate process and requirements, the data analyst will deepen the investigation and reporting, and marketing will develop acquisition and message tests where justified. Those are later phases of the wider project.
 
 ## Data basis
 
@@ -121,15 +121,18 @@ The next professional handoff is documented in the [handoff brief](bdm/step-04/d
 
 ## Review and reproduce
 
-Start with the [BDM recommendation](bdm/step-04/docs/bdm_recommendation.md), inspect its [case evidence](bdm/step-04/data/case_evidence.csv), then review the supporting CRM and competitor workbooks.
+Start with the [BDM recommendation](step-04/docs/bdm_recommendation.md), inspect its [case evidence](step-04/data/case_evidence.csv), then review the supporting CRM and competitor workbooks.
 
 From the repository root:
 
 ```bash
-python3 scripts/validate_project.py
+python3 step-01/scripts/reproduce_baseline.py
+python3 step-02/scripts/validate_research.py
+python3 step-03/scripts/validate_data.py
+python3 step-04/scripts/analyze_opportunities.py
 ```
 
-The supplied scripts reproduce the data checks and diagnosis. The [reproduction guide](docs/reproduction.md) explains workbook refresh limits and individual commands. The [upload guide](docs/github_upload_guide.md) explains the repository layout.
+The supplied scripts reproduce the data checks and diagnosis. The [metric definitions](step-03/docs/metric_definitions.md) explain the baseline calculations, and the [data model and refresh guide](step-03/docs/data_model_and_provenance.md) explains record relationships and workbook refresh requirements. The scripts do not rebuild every workbook layout.
 
 ## Project documents
 

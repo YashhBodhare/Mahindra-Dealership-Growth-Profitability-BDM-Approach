@@ -34,7 +34,7 @@ The rates and costs are illustrative. ₹57,500 is the mean of the 16 synthetic 
 From the repository root:
 
 ```bash
-python3 bdm/step-04/scripts/analyze_opportunities.py
+python3 step-04/scripts/analyze_opportunities.py
 ```
 
-The script reads the adjacent Step 3 snapshot, joins records by stable IDs, derives exception flags and deduplicates primary queues. The workbook independently calculates those flags and planning results. [Return to the master README](../../README.md).
+The script reads the adjacent Step 3 snapshot, joins records by stable IDs, derives exception flags and deduplicates primary queues. The workbook independently calculates those flags and planning results. [Return to the master README](../README.md).
